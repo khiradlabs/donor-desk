@@ -59,6 +59,8 @@ def main() -> None:
         z.write(out, "check-matcher/check-matcher.html")
         if (HERE / "guide.html").exists():
             z.write(HERE / "guide.html", "check-matcher/guide.html")
+        if (HERE / "trial-plan.html").exists():
+            z.write(HERE / "trial-plan.html", "check-matcher/trial-plan.html")
         z.write(DATA / "p4b_check_scans.csv", "check-matcher/sample-data/sample_check_scans.csv")
         z.write(DATA / "p2_constituents.csv", "check-matcher/sample-data/sample_donors.csv")
         z.write(DATA / "p2_appeals.csv", "check-matcher/sample-data/sample_appeal_codes.csv")

@@ -33,7 +33,7 @@ Both steps run on the staff member's own computer and hand back donor IDs, not n
 3. Click "Try with sample data", then "Match checks".
 4. Read the counts and the review list. Download the results spreadsheet.
 
-The printable one-page staff guide is `guide.html` in the same zip. `package/how-it-works.html` shows the steps as a diagram.
+The printable one-page staff guide is `guide.html` in the same zip, next to the one-day trial plan, `trial-plan.html`. `package/how-it-works.html` shows the steps as a diagram.
 
 **Weekly Call List (needs Python and uv):**
 
@@ -89,6 +89,19 @@ The model gives the confidence for name-and-ZIP matches. It learned to tell a tr
 - The donor export from Raiser's Edge, refreshed before each deposit batch.
 - The check fields as a spreadsheet. Column names can differ; the page maps them.
 - A trial on one real deposit day, with a person checking every row, before anyone trusts "Ready to enter".
+
+## How the food bank can test it before trusting it
+
+The printable plan is `package/trial-plan.html`, also inside the zip. In short:
+
+1. Name one staff owner and agree what data the tool may see.
+2. Pick one real deposit day and enter every check by hand, as today.
+3. Run the tool beside it on the same checks, on the same computer. Nothing leaves it.
+4. Compare the two lists and count: ready and right, ready and wrong, sent to a person.
+5. If any "Ready to enter" check was wrong, do not rely on it yet. Send that kind of check to a person every time.
+6. After a clean week, use "Ready to enter" as a head start, and spot-check ten a week.
+
+The tool only suggests. A person types every gift, so the trial cannot change a record.
 
 ## What we'd build next
 

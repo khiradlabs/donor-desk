@@ -1,0 +1,31 @@
+appeal_code,appeal_name,channel,starts,fiscal_year
+24SPR-DM,Spring mail appeal,Direct mail,2024-03-15,FY24
+24SUM-EM,Summer hunger email series,Email,2024-06-10,FY24
+24BTS,Back-to-school backpack appeal,Email + social,2024-08-01,FY25
+24GT,Giving Tuesday,Online,2024-11-26,FY25
+24HOL-DM,Holiday mail appeal,Direct mail,2024-11-10,FY25
+24YE-EM,Year-end email,Email,2024-12-15,FY25
+245K,Summer 5K,Event,2024-06-20,FY24
+24CLAY,Clay shoot,Event,2024-09-18,FY25
+24GALA,Gala,Event,2024-02-20,FY24
+25SPR-DM,Spring mail appeal,Direct mail,2025-03-15,FY25
+25SUM-EM,Summer hunger email series,Email,2025-06-10,FY25
+25BTS,Back-to-school backpack appeal,Email + social,2025-08-01,FY26
+25GT,Giving Tuesday,Online,2025-11-25,FY26
+25HOL-DM,Holiday mail appeal,Direct mail,2025-11-10,FY26
+25YE-EM,Year-end email,Email,2025-12-15,FY26
+255K,Summer 5K,Event,2025-06-20,FY25
+25CLAY,Clay shoot,Event,2025-09-18,FY26
+25GALA,Gala,Event,2025-02-20,FY25
+26SPR-DM,Spring mail appeal,Direct mail,2026-03-15,FY26
+26SUM-EM,Summer hunger email series,Email,2026-06-10,FY26
+26BTS,Back-to-school backpack appeal,Email + social,2026-08-01,FY27
+26GT,Giving Tuesday,Online,2026-11-24,FY27
+26HOL-DM,Holiday mail appeal,Direct mail,2026-11-10,FY27
+26YE-EM,Year-end email,Email,2026-12-15,FY27
+265K,Summer 5K,Event,2026-06-20,FY26
+26CLAY,Clay shoot,Event,2026-09-18,FY27
+26GALA,Gala,Event,2026-02-20,FY26
+MONTHLY,Monthly giving program,Online recurring,2019-01-01,all
+WORKPLACE,Workplace giving and donor-advised funds,Platform import,2019-01-01,all
+UNSOL,Unsolicited / general,Any,2019-01-01,all

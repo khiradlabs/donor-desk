@@ -3,3 +3,8 @@ data/real-kdd98/
 __pycache__/
 .env
 *.pyc
+private/
+checks/fake/
+*.log
+node_modules/
+.DS_Store

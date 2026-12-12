@@ -1,0 +1,724 @@
+{
+  "generated_at": "2026-12-12T09:51:16-06:00",
+  "data_label": "synthetic",
+  "forecast_month": "2026-12",
+  "model": {
+    "name": "order-forecast-v1",
+    "error_wape": 0.174,
+    "baseline_same_month_last_year_wape": 0.2,
+    "baseline_last_month_wape": 0.22,
+    "beats_baselines": true,
+    "holdout_months": [
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "blend_weight_model": 1.0
+  },
+  "totals": {
+    "pounds": 1279920,
+    "low": 1247150,
+    "high": 1337432,
+    "change_vs_last_month_pct": 1.4,
+    "change_vs_same_month_last_year_pct": 8.2
+  },
+  "by_category": [
+    {
+      "category": "produce",
+      "pounds": 306141,
+      "low": 292095,
+      "high": 318154,
+      "last_month": 299542
+    },
+    {
+      "category": "canned goods",
+      "pounds": 288339,
+      "low": 275110,
+      "high": 299654,
+      "last_month": 282404
+    },
+    {
+      "category": "grains and pasta",
+      "pounds": 184095,
+      "low": 175649,
+      "high": 191319,
+      "last_month": 180607
+    },
+    {
+      "category": "protein",
+      "pounds": 137738,
+      "low": 131419,
+      "high": 143143,
+      "last_month": 137129
+    },
+    {
+      "category": "bakery",
+      "pounds": 106957,
+      "low": 102050,
+      "high": 111154,
+      "last_month": 105729
+    },
+    {
+      "category": "dairy",
+      "pounds": 94331,
+      "low": 90003,
+      "high": 98033,
+      "last_month": 95270
+    },
+    {
+      "category": "beverages",
+      "pounds": 91485,
+      "low": 87288,
+      "high": 95075,
+      "last_month": 90967
+    },
+    {
+      "category": "frozen meals",
+      "pounds": 70834,
+      "low": 67584,
+      "high": 73614,
+      "last_month": 71039
+    }
+  ],
+  "by_agency": [
+    {
+      "agency_id": "A226",
+      "name": "Grangerland Shelter Kitchen 27",
+      "pounds": 70894,
+      "last_month": 73040,
+      "change_pct": -2.9
+    },
+    {
+      "agency_id": "A244",
+      "name": "Magnolia Shelter Kitchen 45",
+      "pounds": 64654,
+      "last_month": 62646,
+      "change_pct": 3.2
+    },
+    {
+      "agency_id": "A218",
+      "name": "Dobbin School Backpack Program 19",
+      "pounds": 62374,
+      "last_month": 60166,
+      "change_pct": 3.7
+    },
+    {
+      "agency_id": "A230",
+      "name": "Pinehurst Mobile Market 31",
+      "pounds": 57192,
+      "last_month": 42593,
+      "change_pct": 34.3
+    },
+    {
+      "agency_id": "A241",
+      "name": "Montgomery Community Pantry 42",
+      "pounds": 50866,
+      "last_month": 51929,
+      "change_pct": -2.0
+    },
+    {
+      "agency_id": "A200",
+      "name": "Splendora Community Pantry 1",
+      "pounds": 44104,
+      "last_month": 45050,
+      "change_pct": -2.1
+    },
+    {
+      "agency_id": "A260",
+      "name": "Conroe Mobile Market 61",
+      "pounds": 40184,
+      "last_month": 35544,
+      "change_pct": 13.1
+    },
+    {
+      "agency_id": "A251",
+      "name": "New Caney Community Pantry 52",
+      "pounds": 40018,
+      "last_month": 37526,
+      "change_pct": 6.6
+    },
+    {
+      "agency_id": "A232",
+      "name": "Willis Community Pantry 33",
+      "pounds": 39954,
+      "last_month": 42881,
+      "change_pct": -6.8
+    },
+    {
+      "agency_id": "A249",
+      "name": "Dobbin Shelter Kitchen 50",
+      "pounds": 37580,
+      "last_month": 40008,
+      "change_pct": -6.1
+    },
+    {
+      "agency_id": "A252",
+      "name": "Magnolia Mobile Market 53",
+      "pounds": 36183,
+      "last_month": 39356,
+      "change_pct": -8.1
+    },
+    {
+      "agency_id": "A216",
+      "name": "Willis Shelter Kitchen 17",
+      "pounds": 32127,
+      "last_month": 33295,
+      "change_pct": -3.5
+    },
+    {
+      "agency_id": "A231",
+      "name": "Panorama Community Pantry 32",
+      "pounds": 31592,
+      "last_month": 26707,
+      "change_pct": 18.3
+    },
+    {
+      "agency_id": "A253",
+      "name": "Montgomery Community Pantry 54",
+      "pounds": 26683,
+      "last_month": 25459,
+      "change_pct": 4.8
+    },
+    {
+      "agency_id": "A205",
+      "name": "Splendora Community Pantry 6",
+      "pounds": 25264,
+      "last_month": 20924,
+      "change_pct": 20.7
+    },
+    {
+      "agency_id": "A227",
+      "name": "Panorama Shelter Kitchen 28",
+      "pounds": 24949,
+      "last_month": 17599,
+      "change_pct": 41.8
+    },
+    {
+      "agency_id": "A267",
+      "name": "Porter Community Pantry 68",
+      "pounds": 23328,
+      "last_month": 22923,
+      "change_pct": 1.8
+    },
+    {
+      "agency_id": "A233",
+      "name": "New Caney Senior Center 34",
+      "pounds": 22441,
+      "last_month": 22663,
+      "change_pct": -1.0
+    },
+    {
+      "agency_id": "A262",
+      "name": "Splendora Community Pantry 63",
+      "pounds": 22124,
+      "last_month": 22420,
+      "change_pct": -1.3
+    },
+    {
+      "agency_id": "A240",
+      "name": "Porter Community Pantry 41",
+      "pounds": 21172,
+      "last_month": 21143,
+      "change_pct": 0.1
+    },
+    {
+      "agency_id": "A235",
+      "name": "Grangerland Community Pantry 36",
+      "pounds": 19277,
+      "last_month": 20014,
+      "change_pct": -3.7
+    },
+    {
+      "agency_id": "A207",
+      "name": "Panorama Community Pantry 8",
+      "pounds": 18638,
+      "last_month": 19184,
+      "change_pct": -2.8
+    },
+    {
+      "agency_id": "A214",
+      "name": "Oak Ridge Community Pantry 15",
+      "pounds": 18481,
+      "last_month": 19791,
+      "change_pct": -6.6
+    },
+    {
+      "agency_id": "A238",
+      "name": "Porter Community Pantry 39",
+      "pounds": 17943,
+      "last_month": 18759,
+      "change_pct": -4.3
+    },
+    {
+      "agency_id": "A264",
+      "name": "Pinehurst Community Pantry 65",
+      "pounds": 17532,
+      "last_month": 19666,
+      "change_pct": -10.9
+    },
+    {
+      "agency_id": "A222",
+      "name": "Porter Community Pantry 23",
+      "pounds": 17216,
+      "last_month": 18265,
+      "change_pct": -5.7
+    },
+    {
+      "agency_id": "A268",
+      "name": "Pinehurst Shelter Kitchen 69",
+      "pounds": 16619,
+      "last_month": 12448,
+      "change_pct": 33.5
+    },
+    {
+      "agency_id": "A225",
+      "name": "Panorama Shelter Kitchen 26",
+      "pounds": 16420,
+      "last_month": 17893,
+      "change_pct": -8.2
+    },
+    {
+      "agency_id": "A266",
+      "name": "Magnolia Mobile Market 67",
+      "pounds": 16415,
+      "last_month": 16527,
+      "change_pct": -0.7
+    },
+    {
+      "agency_id": "A263",
+      "name": "Dobbin Community Pantry 64",
+      "pounds": 16145,
+      "last_month": 15828,
+      "change_pct": 2.0
+    },
+    {
+      "agency_id": "A265",
+      "name": "Conroe Community Pantry 66",
+      "pounds": 16128,
+      "last_month": 17153,
+      "change_pct": -6.0
+    },
+    {
+      "agency_id": "A234",
+      "name": "Cut and Shoot Community Pantry 35",
+      "pounds": 15979,
+      "last_month": 17964,
+      "change_pct": -11.0
+    },
+    {
+      "agency_id": "A208",
+      "name": "Tamina Senior Center 9",
+      "pounds": 15623,
+      "last_month": 14529,
+      "change_pct": 7.5
+    },
+    {
+      "agency_id": "A243",
+      "name": "Montgomery Shelter Kitchen 44",
+      "pounds": 14355,
+      "last_month": 15403,
+      "change_pct": -6.8
+    },
+    {
+      "agency_id": "A209",
+      "name": "Porter Senior Center 10",
+      "pounds": 11421,
+      "last_month": 12841,
+      "change_pct": -11.1
+    },
+    {
+      "agency_id": "A203",
+      "name": "Splendora Senior Center 4",
+      "pounds": 11308,
+      "last_month": 13400,
+      "change_pct": -15.6
+    },
+    {
+      "agency_id": "A269",
+      "name": "Cut and Shoot Community Pantry 70",
+      "pounds": 11174,
+      "last_month": 11237,
+      "change_pct": -0.6
+    },
+    {
+      "agency_id": "A221",
+      "name": "Panorama Community Pantry 22",
+      "pounds": 10695,
+      "last_month": 11386,
+      "change_pct": -6.1
+    },
+    {
+      "agency_id": "A210",
+      "name": "Cut and Shoot Community Pantry 11",
+      "pounds": 10590,
+      "last_month": 10383,
+      "change_pct": 2.0
+    },
+    {
+      "agency_id": "A224",
+      "name": "Dobbin School Backpack Program 25",
+      "pounds": 10552,
+      "last_month": 10121,
+      "change_pct": 4.3
+    },
+    {
+      "agency_id": "A256",
+      "name": "Pinehurst Senior Center 57",
+      "pounds": 10475,
+      "last_month": 9119,
+      "change_pct": 14.9
+    },
+    {
+      "agency_id": "A245",
+      "name": "Dobbin Community Pantry 46",
+      "pounds": 10409,
+      "last_month": 11310,
+      "change_pct": -8.0
+    },
+    {
+      "agency_id": "A219",
+      "name": "Pinehurst Mobile Market 20",
+      "pounds": 9584,
+      "last_month": 10163,
+      "change_pct": -5.7
+    },
+    {
+      "agency_id": "A202",
+      "name": "Magnolia Community Pantry 3",
+      "pounds": 9092,
+      "last_month": 9462,
+      "change_pct": -3.9
+    },
+    {
+      "agency_id": "A212",
+      "name": "Porter Community Pantry 13",
+      "pounds": 9080,
+      "last_month": 9751,
+      "change_pct": -6.9
+    },
+    {
+      "agency_id": "A246",
+      "name": "Tamina Community Pantry 47",
+      "pounds": 8975,
+      "last_month": 8928,
+      "change_pct": 0.5
+    },
+    {
+      "agency_id": "A215",
+      "name": "Panorama Community Pantry 16",
+      "pounds": 8876,
+      "last_month": 8818,
+      "change_pct": 0.7
+    },
+    {
+      "agency_id": "A201",
+      "name": "Oak Ridge Community Pantry 2",
+      "pounds": 8699,
+      "last_month": 8262,
+      "change_pct": 5.3
+    },
+    {
+      "agency_id": "A206",
+      "name": "Conroe School Backpack Program 7",
+      "pounds": 8667,
+      "last_month": 8577,
+      "change_pct": 1.0
+    },
+    {
+      "agency_id": "A255",
+      "name": "Splendora Community Pantry 56",
+      "pounds": 8655,
+      "last_month": 9398,
+      "change_pct": -7.9
+    },
+    {
+      "agency_id": "A229",
+      "name": "Cut and Shoot School Backpack Program 30",
+      "pounds": 8196,
+      "last_month": 7382,
+      "change_pct": 11.0
+    },
+    {
+      "agency_id": "A220",
+      "name": "Montgomery Community Pantry 21",
+      "pounds": 7424,
+      "last_month": 7466,
+      "change_pct": -0.6
+    },
+    {
+      "agency_id": "A211",
+      "name": "Magnolia School Backpack Program 12",
+      "pounds": 7100,
+      "last_month": 7372,
+      "change_pct": -3.7
+    },
+    {
+      "agency_id": "A237",
+      "name": "Panorama Community Pantry 38",
+      "pounds": 7096,
+      "last_month": 8182,
+      "change_pct": -13.3
+    },
+    {
+      "agency_id": "A242",
+      "name": "Magnolia School Backpack Program 43",
+      "pounds": 7049,
+      "last_month": 6801,
+      "change_pct": 3.6
+    },
+    {
+      "agency_id": "A259",
+      "name": "Pinehurst Community Pantry 60",
+      "pounds": 6860,
+      "last_month": 7436,
+      "change_pct": -7.7
+    },
+    {
+      "agency_id": "A223",
+      "name": "Willis Senior Center 24",
+      "pounds": 6826,
+      "last_month": 5545,
+      "change_pct": 23.1
+    },
+    {
+      "agency_id": "A236",
+      "name": "Tamina School Backpack Program 37",
+      "pounds": 6483,
+      "last_month": 7153,
+      "change_pct": -9.4
+    },
+    {
+      "agency_id": "A217",
+      "name": "Conroe School Backpack Program 18",
+      "pounds": 6273,
+      "last_month": 6236,
+      "change_pct": 0.6
+    },
+    {
+      "agency_id": "A228",
+      "name": "New Caney Community Pantry 29",
+      "pounds": 5871,
+      "last_month": 6453,
+      "change_pct": -9.0
+    },
+    {
+      "agency_id": "A247",
+      "name": "Panorama School Backpack Program 48",
+      "pounds": 5836,
+      "last_month": 6367,
+      "change_pct": -8.3
+    },
+    {
+      "agency_id": "A239",
+      "name": "Conroe Community Pantry 40",
+      "pounds": 5109,
+      "last_month": 5517,
+      "change_pct": -7.4
+    },
+    {
+      "agency_id": "A250",
+      "name": "Tamina Community Pantry 51",
+      "pounds": 5065,
+      "last_month": 4839,
+      "change_pct": 4.7
+    },
+    {
+      "agency_id": "A254",
+      "name": "Porter Community Pantry 55",
+      "pounds": 4392,
+      "last_month": 4587,
+      "change_pct": -4.3
+    },
+    {
+      "agency_id": "A257",
+      "name": "Porter Community Pantry 58",
+      "pounds": 4261,
+      "last_month": 4086,
+      "change_pct": 4.3
+    },
+    {
+      "agency_id": "A213",
+      "name": "Magnolia Community Pantry 14",
+      "pounds": 3996,
+      "last_month": 4044,
+      "change_pct": -1.2
+    },
+    {
+      "agency_id": "A248",
+      "name": "Willis Mobile Market 49",
+      "pounds": 3727,
+      "last_month": 3959,
+      "change_pct": -5.9
+    },
+    {
+      "agency_id": "A261",
+      "name": "Pinehurst School Backpack Program 62",
+      "pounds": 3713,
+      "last_month": 3819,
+      "change_pct": -2.8
+    },
+    {
+      "agency_id": "A258",
+      "name": "Porter Community Pantry 59",
+      "pounds": 3435,
+      "last_month": 2713,
+      "change_pct": 26.6
+    },
+    {
+      "agency_id": "A204",
+      "name": "Pinehurst Community Pantry 5",
+      "pounds": 2502,
+      "last_month": 2278,
+      "change_pct": 9.8
+    }
+  ],
+  "history": [
+    {
+      "month": "2023-12",
+      "pounds": 850781
+    },
+    {
+      "month": "2024-01",
+      "pounds": 746217
+    },
+    {
+      "month": "2024-02",
+      "pounds": 680359
+    },
+    {
+      "month": "2024-03",
+      "pounds": 690097
+    },
+    {
+      "month": "2024-04",
+      "pounds": 716117
+    },
+    {
+      "month": "2024-05",
+      "pounds": 719797
+    },
+    {
+      "month": "2024-06",
+      "pounds": 740117
+    },
+    {
+      "month": "2024-07",
+      "pounds": 1342890
+    },
+    {
+      "month": "2024-08",
+      "pounds": 837581
+    },
+    {
+      "month": "2024-09",
+      "pounds": 754524
+    },
+    {
+      "month": "2024-10",
+      "pounds": 797496
+    },
+    {
+      "month": "2024-11",
+      "pounds": 896815
+    },
+    {
+      "month": "2024-12",
+      "pounds": 916391
+    },
+    {
+      "month": "2025-01",
+      "pounds": 902855
+    },
+    {
+      "month": "2025-02",
+      "pounds": 856844
+    },
+    {
+      "month": "2025-03",
+      "pounds": 896113
+    },
+    {
+      "month": "2025-04",
+      "pounds": 866621
+    },
+    {
+      "month": "2025-05",
+      "pounds": 878413
+    },
+    {
+      "month": "2025-06",
+      "pounds": 983197
+    },
+    {
+      "month": "2025-07",
+      "pounds": 999815
+    },
+    {
+      "month": "2025-08",
+      "pounds": 1053755
+    },
+    {
+      "month": "2025-09",
+      "pounds": 998176
+    },
+    {
+      "month": "2025-10",
+      "pounds": 1030823
+    },
+    {
+      "month": "2025-11",
+      "pounds": 1183938
+    },
+    {
+      "month": "2025-12",
+      "pounds": 1182471
+    },
+    {
+      "month": "2026-01",
+      "pounds": 1109386
+    },
+    {
+      "month": "2026-02",
+      "pounds": 968765
+    },
+    {
+      "month": "2026-03",
+      "pounds": 1037943
+    },
+    {
+      "month": "2026-04",
+      "pounds": 1022503
+    },
+    {
+      "month": "2026-05",
+      "pounds": 1082346
+    },
+    {
+      "month": "2026-06",
+      "pounds": 1091332
+    },
+    {
+      "month": "2026-07",
+      "pounds": 1146740
+    },
+    {
+      "month": "2026-08",
+      "pounds": 1121587
+    },
+    {
+      "month": "2026-09",
+      "pounds": 1093232
+    },
+    {
+      "month": "2026-10",
+      "pounds": 1115444
+    },
+    {
+      "month": "2026-11",
+      "pounds": 1262687
+    }
+  ]
+}

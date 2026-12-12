@@ -1,0 +1,16 @@
+report_id,partner_id,issue,detail
+,P-010,No report by the 8th,1 report(s) expected
+R30113,P-014,Extra zeros,total_individuals typed as 189400 (should be about 1894)
+R30129,P-030,Households and individuals swapped,households > individuals
+R30145,P-046,ZIP total doesn't match individuals,people by ZIP add up to more than total_individuals
+R30148,P-049,Age bands don't add up,ages sum to more than total_individuals
+R30151,P-051,Duplicate submission,same numbers as R30150
+R30155,P-055,ZIP outside MCFB's service area,77339 (Kingwood) is not MCFB's
+R30158,P-058,Blank instead of 0,veterans and eth_asian left blank
+R30160,P-060,Extra zeros,total_individuals typed as 31100 (should be about 311)
+,P-061,No report by the 8th,1 report(s) expected
+R30162,P-063,Households and individuals swapped,households > individuals
+,P-081,No report by the 8th,1 report(s) expected
+R30181,P-086,ZIP total doesn't match individuals,people by ZIP add up to more than total_individuals
+R30184,P-089,Date matches no distribution,Thanksgiving Day; no market scheduled
+R30186,P-091,Age bands don't add up,ages sum to more than total_individuals

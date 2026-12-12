@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check matcher (works offline)</title>
+<style>
+/*STYLE*/
+</style>
+</head>
+<body>
+<main>
+<h1>Check matcher</h1>
+<p>Match mailed checks to donor IDs. You review the list. You type the gifts into Raiser's Edge yourself.</p>
+<p class="safe">Nothing leaves this computer. This page cannot reach the internet: the browser blocks every connection it could try to make. It works with wifi turned off.</p>
+
+<section class="step noprint">
+<h2><span>1</span>Choose your files</h2>
+<p>Drop a file on each box, or click to pick it. Files must be CSV (comma separated). Excel can save one with File, Save As.</p>
+<div class="drops">
+  <div class="drop" id="drop-scans"><b>Check scan export</b><small>One row per check: name, amount, ZIP, reply slip fields.</small><input type="file" id="file-scans" accept=".csv,text/csv,text/plain" aria-label="Check scan export file"><div class="got" id="got-scans"></div></div>
+  <div class="drop" id="drop-donors"><b>Donor export</b><small>From Raiser's Edge: donor ID, name, ZIP.</small><input type="file" id="file-donors" accept=".csv,text/csv,text/plain" aria-label="Donor export file"><div class="got" id="got-donors"></div></div>
+  <div class="drop" id="drop-appeals"><b>Appeal codes (optional)</b><small>A list of valid appeal codes. Leave empty to skip that check.</small><input type="file" id="file-appeals" accept=".csv,text/csv,text/plain" aria-label="Appeal codes file"><div class="got" id="got-appeals"></div></div>
+</div>
+<p class="or">No files to hand? <button type="button" class="second" id="try-sample">Try with sample data</button> uses 120 invented checks and 906 invented donors stored inside this page.</p>
+<p class="msg" id="message" role="status" aria-live="polite"></p>
+</section>
+
+<section class="step noprint" id="step-map" hidden>
+<h2><span>2</span>Check the columns</h2>
+<p>The page guessed which column is which from the header names. Fix any that are wrong. Columns marked "needed" must be set.</p>
+<div id="mapping"></div>
+<h2 style="margin-top:1.2em"><span>3</span>Match</h2>
+<p id="run-note"></p>
+<button type="button" id="run" disabled>Match checks</button>
+</section>
+
+<section class="step" id="results" hidden>
+<h2>Results</h2>
+<p class="sample" id="sample-label" hidden>Sample data, all invented. No real donor or check is shown here.</p>
+<div class="cards">
+  <div class="card"><b id="n-all">0</b>checks in this file</div>
+  <div class="card ok"><b id="n-ready">0</b>ready to enter</div>
+  <div class="card person"><b id="n-review">0</b>need a person</div>
+  <div class="card new"><b id="n-new">0</b>of those, possible new donors</div>
+</div>
+<p>This is a list for you to work from. It changes nothing in Raiser's Edge. A person confirms every gift before it is typed in.</p>
+<p class="small" id="no-appeals" hidden>No appeal code list was given, so appeal codes were not checked against a list.</p>
+<div class="tools">
+  <button type="button" id="download">Download results as CSV</button>
+  <button type="button" class="second" id="print">Print this list</button>
+  <button type="button" class="second" id="start-over">Start over</button>
+  <label class="switch"><input type="checkbox" id="show-names"> Show printed payer names on this computer</label>
+</div>
+<p class="small" id="download-note" role="status" aria-live="polite">The downloaded file holds donor IDs only. It never holds a name.</p>
+<p class="small" id="names-note" hidden>Names are shown on this screen only, to help you review. They are not in the downloaded file. They will appear on paper if you print now.</p>
+
+<h3 id="review-title">Needs a person</h3>
+<div id="review-list"></div>
+
+<details>
+<summary id="ready-title">Ready to enter</summary>
+<div id="ready-list"></div>
+</details>
+
+<details>
+<summary>What the confidence levels mean</summary>
+<div class="scroll"><table><thead><tr><th>Match confidence</th><th>Meaning</th><th>Checks in this file</th><th>Of those, ready to enter</th><th>How often the suggestion was right in testing</th></tr></thead><tbody id="levels"></tbody></table></div>
+<p class="small">Match confidence says how sure the page is about <b>which donor</b>. It does not say the check is ready. A High match still goes to a person when the scanned fields disagree, for example the amount in numbers against the amount in words. A suggested new donor always goes to a person. "Scanned fields" says whether the fields on the scan agree with each other.</p>
+<p class="small" id="held-note"></p>
+</details>
+
+<details>
+<summary>How it decides, and its limits</summary>
+<p>Strongest first: a donor ID from the slip barcode, then a donor ID printed on the slip, then the printed name and ZIP compared with every donor. An ID is trusted only when the name on the check fits that donor record. If they disagree, the check goes to a person.</p>
+<p>A name match is marked ready only at 95% confidence or more, with no close second record. If no donor is close, the page suggests NEW.</p>
+<p>Also sent to a person: amounts that differ (the written amount is recorded), a missing reply slip, an appeal code not on your list, a donor marked do not solicit, a possible duplicate check, and a check dated more than 180 days before deposit.</p>
+<p><b>Limits.</b> This was tested on invented sample data only. The confidence model inside this page was trained on invented donor names, not on your donors. Real names will have more look-alikes. Before real use, the food bank needs a named owner for this tool and an agreed list of the data it may see.</p>
+</details>
+</section>
+</main>
+<script id="model-data" type="application/json">/*MODEL*/</script>
+<script id="sample-data" type="application/json">/*SAMPLE*/</script>
+<script id="matcher-code">
+/*MATCHER*/
+</script>
+<script id="app-code">
+/*APP*/
+</script>
+</body>
+</html>

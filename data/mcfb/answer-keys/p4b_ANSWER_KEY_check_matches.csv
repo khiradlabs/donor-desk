@@ -1,0 +1,121 @@
+scan_id,true_constituent_id,appeal_code,amount_to_record,why_tricky
+SCAN-0001,C104392,UNSOL,65.00,"Middle initial on check, not in file"
+SCAN-0002,C104775,26HOL-DM,60.00,
+SCAN-0003,C105272,26HOL-DM,75.00,
+SCAN-0004,C106183,26HOL-DM,90.00,"Middle initial on check, not in file"
+SCAN-0005,C105600,26HOL-DM,35.00,Check from a trust; slip names the donor
+SCAN-0006,C105060,26HOL-DM,260.00,
+SCAN-0007,C107629,26HOL-DM,20.00,
+SCAN-0008,C105229,26HOL-DM,50.00,Initial only on check
+SCAN-0009,C104879,26HOL-DM,275.00,
+SCAN-0010,C106437,26HOL-DM,105.00,
+SCAN-0011,C104222,26HOL-DM,15.00,
+SCAN-0012,C105888,26HOL-DM,140.00,
+SCAN-0013,C106772,26HOL-DM,100.00,
+SCAN-0014,C106659,26HOL-DM,30.00,
+SCAN-0015,C105790,26HOL-DM,300.00,Initial only on check
+SCAN-0016,C107180,26HOL-DM,50.00,
+SCAN-0017,C107146,26HOL-DM,35.00,
+SCAN-0018,C105798,26HOL-DM,45.00,
+SCAN-0019,C106673,26HOL-DM,75.00,
+SCAN-0020,C104405,26HOL-DM,170.00,
+SCAN-0021,C105598,26HOL-DM,15.00,
+SCAN-0022,C106950,26HOL-DM,680.00,
+SCAN-0023,C105421,26HOL-DM,110.00,Name on check differs from file (maybe a name change)
+SCAN-0024,C104771,26HOL-DM,55.00,
+SCAN-0025,C106516,26HOL-DM,25.00,Name on check differs from file (maybe a name change)
+SCAN-0026,C104362,26HOL-DM,100.00,Written amount and number amount differ
+SCAN-0027,C104818,26HOL-DM,235.00,
+SCAN-0028,C104311,26HOL-DM,95.00,
+SCAN-0029,C107632,26HOL-DM,110.00,
+SCAN-0030,C107187,26HOL-DM,285.00,
+SCAN-0031,C106048,26HOL-DM,25.00,"Middle initial on check, not in file"
+SCAN-0032,C105836,26HOL-DM,175.00,
+SCAN-0033,C104504,26HOL-DM,25.00,
+SCAN-0034,C106277,26HOL-DM,110.00,
+SCAN-0035,C106175,26HOL-DM,340.00,
+SCAN-0036,NEW,UNSOL,50.00,Not in the file: a first-time donor
+SCAN-0037,NEW,UNSOL,80.00,Not in the file: a first-time donor
+SCAN-0038,NEW,26HOL-DM,35.00,Not in the file: a first-time donor
+SCAN-0039,NEW,26HOL-DM,20.00,Not in the file: a first-time donor
+SCAN-0040,NEW,26HOL-DM,90.00,Not in the file: a first-time donor
+SCAN-0041,C107601,26HOL-DM,185.00,
+SCAN-0042,C105916,26HOL-DM,265.00,
+SCAN-0043,C104404,26HOL-DM,60.00,Check from a trust; slip names the donor
+SCAN-0044,C104688,26HOL-DM,55.00,Name on check differs from file (maybe a name change)
+SCAN-0045,C104423,26HOL-DM,100.00,
+SCAN-0046,C106798,26HOL-DM,270.00,
+SCAN-0047,C106439,26HOL-DM,20.00,
+SCAN-0048,C106809,UNSOL,50.00,
+SCAN-0049,C104238,26HOL-DM,35.00,
+SCAN-0050,C105485,UNSOL,120.00,Initial only on check
+SCAN-0051,C104898,26HOL-DM,80.00,Name on check differs from file (maybe a name change)
+SCAN-0052,C104677,26HOL-DM,65.00,
+SCAN-0053,C104410,26HOL-DM,235.00,
+SCAN-0054,C105758,26HOL-DM,30.00,
+SCAN-0055,C105061,26HOL-DM,75.00,"Middle initial on check, not in file"
+SCAN-0056,C106419,26HOL-DM,20.00,
+SCAN-0057,C105405,26HOL-DM,95.00,
+SCAN-0058,C106667,26HOL-DM,90.00,
+SCAN-0059,C104921,26HOL-DM,25.00,
+SCAN-0060,C106755,26HOL-DM,20.00,
+SCAN-0061,C106327,26HOL-DM,85.00,Check from a trust; slip names the donor
+SCAN-0062,C106395,26HOL-DM,35.00,Initial only on check
+SCAN-0063,C107204,26HOL-DM,30.00,
+SCAN-0064,C106115,26HOL-DM,85.00,Name on check differs from file (maybe a name change)
+SCAN-0065,C106657,26HOL-DM,85.00,
+SCAN-0066,C104445,26HOL-DM,75.00,
+SCAN-0067,C107690,26HOL-DM,195.00,Name on check differs from file (maybe a name change)
+SCAN-0068,C105981,26HOL-DM,90.00,Initial only on check
+SCAN-0069,C105117,26HOL-DM,105.00,Name on check differs from file (maybe a name change)
+SCAN-0070,C105204,26HOL-DM,225.00,
+SCAN-0071,C106943,26HOL-DM,355.00,
+SCAN-0072,C106591,26HOL-DM,125.00,Name on check differs from file (maybe a name change)
+SCAN-0073,C105780,26HOL-DM,165.00,
+SCAN-0074,C107685,26HOL-DM,85.00,
+SCAN-0075,C105202,UNSOL,65.00,
+SCAN-0076,NEW,26HOL-DM,115.00,Not in the file: a first-time donor
+SCAN-0077,NEW,UNSOL,65.00,Not in the file: a first-time donor
+SCAN-0078,NEW,26HOL-DM,50.00,Not in the file: a first-time donor
+SCAN-0079,NEW,26HOL-DM,90.00,Not in the file: a first-time donor
+SCAN-0080,NEW,26HOL-DM,25.00,Not in the file: a first-time donor
+SCAN-0081,C104508,26HOL-DM,95.00,Name on check differs from file (maybe a name change)
+SCAN-0082,C104435,UNSOL,25.00,
+SCAN-0083,C105163,26HOL-DM,50.00,Name on check differs from file (maybe a name change)
+SCAN-0084,C104756,UNSOL,65.00,Initial only on check; Written amount and number amount differ
+SCAN-0085,C105845,26HOL-DM,60.00,
+SCAN-0086,C105518,26HOL-DM,375.00,"Middle initial on check, not in file"
+SCAN-0087,C105462,26HOL-DM,35.00,Written amount and number amount differ
+SCAN-0088,C104722,26HOL-DM,250.00,
+SCAN-0089,C104543,26HOL-DM,55.00,Initial only on check
+SCAN-0090,C107573,26HOL-DM,95.00,
+SCAN-0091,C104908,26HOL-DM,65.00,Name on check differs from file (maybe a name change)
+SCAN-0092,C104285,26HOL-DM,150.00,
+SCAN-0093,C104745,26HOL-DM,80.00,
+SCAN-0094,C107122,26HOL-DM,65.00,
+SCAN-0095,C107618,26HOL-DM,60.00,
+SCAN-0096,C105661,26HOL-DM,60.00,Initial only on check
+SCAN-0097,C105592,26HOL-DM,180.00,Initial only on check
+SCAN-0098,C106056,26HOL-DM,320.00,
+SCAN-0099,C105024,26HOL-DM,20.00,
+SCAN-0100,C105282,26HOL-DM,60.00,"Middle initial on check, not in file"
+SCAN-0101,C104957,UNSOL,15.00,
+SCAN-0102,C105181,UNSOL,195.00,
+SCAN-0103,C107097,UNSOL,90.00,
+SCAN-0104,C105732,26HOL-DM,25.00,
+SCAN-0105,C107588,26HOL-DM,100.00,Initial only on check; Written amount and number amount differ
+SCAN-0106,C104903,26HOL-DM,30.00,Written amount and number amount differ
+SCAN-0107,C105265,26HOL-DM,75.00,
+SCAN-0108,C105565,26HOL-DM,35.00,Initial only on check
+SCAN-0109,C105619,26HOL-DM,180.00,
+SCAN-0110,C105187,26HOL-DM,270.00,Name on check differs from file (maybe a name change)
+SCAN-0111,C107145,26HOL-DM,80.00,Name on check differs from file (maybe a name change)
+SCAN-0112,C106356,26HOL-DM,50.00,"Middle initial on check, not in file"
+SCAN-0113,C104357,26HOL-DM,145.00,
+SCAN-0114,C105008,26HOL-DM,115.00,"Middle initial on check, not in file"
+SCAN-0115,C105754,UNSOL,45.00,Initial only on check
+SCAN-0116,NEW,26HOL-DM,55.00,Not in the file: a first-time donor
+SCAN-0117,NEW,UNSOL,35.00,Not in the file: a first-time donor
+SCAN-0118,NEW,26HOL-DM,30.00,Not in the file: a first-time donor
+SCAN-0119,NEW,26HOL-DM,20.00,Not in the file: a first-time donor
+SCAN-0120,NEW,UNSOL,30.00,Not in the file: a first-time donor

@@ -1,0 +1,121 @@
+scan_id,suggested_constituent_id,confidence,match_confidence_level,tier,appeal_code,amount_to_record,status,needs_review,fields_agree,fields_note,reason,slip_note
+SCAN-0001,C104392,0.99,High,name_zip,UNSOL,65.00,Needs a person,yes,no,reply slip missing,"Printed name fits C104392, same ZIP, no close second record; No reply slip, appeal set to UNSOL",
+SCAN-0002,C104775,0.99,High,barcode,26HOL-DM,60.00,Ready to enter,no,yes,,Barcode gives C104775 and the printed name fits that record,asks about monthly giving
+SCAN-0003,C105272,0.97,High,slip_id,26HOL-DM,75.00,Ready to enter,no,yes,,Printed slip ID gives C105272 and the printed name fits that record,
+SCAN-0004,C106183,0.99,High,barcode,26HOL-DM,90.00,Ready to enter,no,yes,,Barcode gives C106183 and the printed name fits that record,asks for no more mail
+SCAN-0005,NEW,,No match found,new,26HOL-DM,35.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C105635 at 3%); Possible new donor,
+SCAN-0006,C105060,0.97,High,slip_id,26HOL-DM,260.00,Ready to enter,no,yes,,Printed slip ID gives C105060 and the printed name fits that record,
+SCAN-0007,C107629,0.99,High,name_zip,26HOL-DM,20.00,Ready to enter,no,yes,,"Printed name fits C107629, same ZIP, no close second record",gift designation written on slip
+SCAN-0008,C105229,0.99,High,barcode,26HOL-DM,50.00,Ready to enter,no,yes,,Barcode gives C105229 and the printed name fits that record,
+SCAN-0009,C104879,0.99,High,barcode,26HOL-DM,275.00,Ready to enter,no,yes,,Barcode gives C104879 and the printed name fits that record,gift designation written on slip
+SCAN-0010,C106437,0.99,High,barcode,26HOL-DM,105.00,Ready to enter,no,yes,,Barcode gives C106437 and the printed name fits that record,asks for no more mail
+SCAN-0011,C104222,0.99,High,name_zip,26HOL-DM,15.00,Ready to enter,no,yes,,"Printed name fits C104222, same ZIP, no close second record",
+SCAN-0012,C105888,0.97,High,slip_id,26HOL-DM,140.00,Ready to enter,no,yes,,Printed slip ID gives C105888 and the printed name fits that record,address change
+SCAN-0013,C106772,0.97,High,slip_id,26HOL-DM,100.00,Ready to enter,no,yes,,Printed slip ID gives C106772 and the printed name fits that record,asks about monthly giving
+SCAN-0014,C106659,0.99,High,barcode,26HOL-DM,30.00,Ready to enter,no,yes,,Barcode gives C106659 and the printed name fits that record,gift designation written on slip
+SCAN-0015,C105790,0.99,High,barcode,26HOL-DM,300.00,Ready to enter,no,yes,,Barcode gives C105790 and the printed name fits that record,
+SCAN-0016,C107180,0.97,High,slip_id,26HOL-DM,50.00,Ready to enter,no,yes,,Printed slip ID gives C107180 and the printed name fits that record,
+SCAN-0017,C107146,0.99,High,name_zip,26HOL-DM,35.00,Ready to enter,no,yes,,"Printed name fits C107146, same ZIP, no close second record",
+SCAN-0018,C105798,0.99,High,name_zip,26HOL-DM,45.00,Ready to enter,no,yes,,"Printed name fits C105798, same ZIP, no close second record",address change
+SCAN-0019,C106673,0.99,High,name_zip,26HOL-DM,75.00,Ready to enter,no,yes,,"Printed name fits C106673, same ZIP, no close second record",asks for no more mail
+SCAN-0020,C104405,0.99,High,name_zip,26HOL-DM,170.00,Ready to enter,no,yes,,"Printed name fits C104405, same ZIP, no close second record",address change
+SCAN-0021,C105598,0.99,High,barcode,26HOL-DM,15.00,Ready to enter,no,yes,,Barcode gives C105598 and the printed name fits that record,
+SCAN-0022,C106950,0.99,High,name_zip,26HOL-DM,680.00,Ready to enter,no,yes,,"Printed name fits C106950, same ZIP, no close second record",address change
+SCAN-0023,NEW,,No match found,new,26HOL-DM,110.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C105438 at 1%); Possible new donor,
+SCAN-0024,C104771,0.97,High,slip_id,26HOL-DM,55.00,Ready to enter,no,yes,,Printed slip ID gives C104771 and the printed name fits that record,
+SCAN-0025,NEW,,No match found,new,26HOL-DM,25.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C105937 at 0%); Possible new donor,address change
+SCAN-0026,C104362,0.99,High,barcode,26HOL-DM,100.00,Needs a person,yes,no,amount in numbers against amount in words,"Barcode gives C104362 and the printed name fits that record; Amount in numbers 110.00 differs from written amount 100.00, written amount recorded",
+SCAN-0027,C104818,0.99,High,name_zip,26HOL-DM,235.00,Ready to enter,no,yes,,"Printed name fits C104818, same ZIP, no close second record",gift designation written on slip
+SCAN-0028,C104311,0.97,High,slip_id,26HOL-DM,95.00,Ready to enter,no,yes,,Printed slip ID gives C104311 and the printed name fits that record,
+SCAN-0029,C107632,0.99,High,barcode,26HOL-DM,110.00,Ready to enter,no,yes,,Barcode gives C107632 and the printed name fits that record,
+SCAN-0030,C107187,0.97,High,slip_id,26HOL-DM,285.00,Ready to enter,no,yes,,Printed slip ID gives C107187 and the printed name fits that record,
+SCAN-0031,C106048,0.88,Medium,name_zip,26HOL-DM,25.00,Needs a person,yes,yes,,"Printed name is closest to C106048 (89%, same ZIP); Name match is not certain",gift designation written on slip
+SCAN-0032,C105836,0.99,High,name_zip,26HOL-DM,175.00,Ready to enter,no,yes,,"Printed name fits C105836, same ZIP, no close second record",
+SCAN-0033,C104504,0.99,High,barcode,26HOL-DM,25.00,Ready to enter,no,yes,,Barcode gives C104504 and the printed name fits that record,
+SCAN-0034,C106277,0.99,High,name_zip,26HOL-DM,110.00,Ready to enter,no,yes,,"Printed name fits C106277, same ZIP, no close second record",address change
+SCAN-0035,C106175,0.99,High,name_zip,26HOL-DM,340.00,Ready to enter,no,yes,,"Printed name fits C106175, same ZIP, no close second record",
+SCAN-0036,NEW,,No match found,new,UNSOL,50.00,Needs a person,yes,no,reply slip missing,"No donor record is close to the printed name and ZIP (nearest C106243 at 11%); Possible new donor; No reply slip, appeal set to UNSOL",
+SCAN-0037,NEW,,No match found,new,UNSOL,80.00,Needs a person,yes,no,reply slip missing,"No donor record is close to the printed name and ZIP (nearest C104260 at 0%); Possible new donor; No reply slip, appeal set to UNSOL",
+SCAN-0038,NEW,,No match found,new,26HOL-DM,35.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C104369 at 0%); Possible new donor,asks about monthly giving
+SCAN-0039,NEW,,No match found,new,26HOL-DM,20.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C105784 at 1%); Possible new donor,
+SCAN-0040,NEW,,No match found,new,26HOL-DM,90.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C106933 at 0%); Possible new donor,asks for no more mail
+SCAN-0041,C107601,0.97,High,slip_id,26HOL-DM,185.00,Ready to enter,no,yes,,Printed slip ID gives C107601 and the printed name fits that record,asks about monthly giving
+SCAN-0042,C105916,0.97,High,slip_id,26HOL-DM,265.00,Ready to enter,no,yes,,Printed slip ID gives C105916 and the printed name fits that record,
+SCAN-0043,C104404,0.50,Low,barcode,26HOL-DM,60.00,Needs a person,yes,no,slip ID against printed name,"Slip points to C104404 but the printed name differs; ZIP match, so this may be a name change; by name alone the nearest record is C106730 (76%)",
+SCAN-0044,NEW,,No match found,new,26HOL-DM,55.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C104864 at 0%); Possible new donor,
+SCAN-0045,C104423,0.99,High,name_zip,26HOL-DM,100.00,Ready to enter,no,yes,,"Printed name fits C104423, same ZIP, no close second record",
+SCAN-0046,C106798,0.99,High,name_zip,26HOL-DM,270.00,Ready to enter,no,yes,,"Printed name fits C106798, same ZIP, no close second record",asks for no more mail
+SCAN-0047,C106439,0.99,High,name_zip,26HOL-DM,20.00,Ready to enter,no,yes,,"Printed name fits C106439, same ZIP, no close second record",
+SCAN-0048,C106809,0.99,High,name_zip,UNSOL,50.00,Needs a person,yes,no,reply slip missing,"Printed name fits C106809, same ZIP, no close second record; No reply slip, appeal set to UNSOL",
+SCAN-0049,C104238,0.99,High,barcode,26HOL-DM,35.00,Ready to enter,no,yes,,Barcode gives C104238 and the printed name fits that record,gift designation written on slip
+SCAN-0050,C105485,0.93,Medium,name_zip,UNSOL,120.00,Needs a person,yes,no,reply slip missing,"Printed name is closest to C105485 (94%, same ZIP); C104759 is also possible (6%); Name match is not certain; No reply slip, appeal set to UNSOL",
+SCAN-0051,C104898,0.50,Low,barcode,26HOL-DM,80.00,Needs a person,yes,no,slip ID against printed name,"Slip points to C104898 but the printed name differs; first name and ZIP match, so this may be a name change; by name alone no record is close, so this may be a new donor",gift designation written on slip
+SCAN-0052,C104677,0.97,High,slip_id,26HOL-DM,65.00,Ready to enter,no,yes,,Printed slip ID gives C104677 and the printed name fits that record,asks about monthly giving
+SCAN-0053,C104410,0.99,High,barcode,26HOL-DM,235.00,Ready to enter,no,yes,,Barcode gives C104410 and the printed name fits that record,
+SCAN-0054,C105758,0.99,High,barcode,26HOL-DM,30.00,Ready to enter,no,yes,,Barcode gives C105758 and the printed name fits that record,
+SCAN-0055,C105061,0.99,High,barcode,26HOL-DM,75.00,Ready to enter,no,yes,,Barcode gives C105061 and the printed name fits that record,asks about monthly giving
+SCAN-0056,C106419,0.99,High,name_zip,26HOL-DM,20.00,Ready to enter,no,yes,,"Printed name fits C106419, same ZIP, no close second record",
+SCAN-0057,C105405,0.99,High,name_zip,26HOL-DM,95.00,Ready to enter,no,yes,,"Printed name fits C105405, same ZIP, no close second record",
+SCAN-0058,C106667,0.99,High,barcode,26HOL-DM,90.00,Ready to enter,no,yes,,Barcode gives C106667 and the printed name fits that record,asks for no more mail
+SCAN-0059,C104921,0.97,High,slip_id,26HOL-DM,25.00,Ready to enter,no,yes,,Printed slip ID gives C104921 and the printed name fits that record,
+SCAN-0060,C106755,0.99,High,barcode,26HOL-DM,20.00,Ready to enter,no,yes,,Barcode gives C106755 and the printed name fits that record,
+SCAN-0061,NEW,,No match found,new,26HOL-DM,85.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C107710 at 1%); Possible new donor,asks for no more mail
+SCAN-0062,C106395,0.96,High,name_zip,26HOL-DM,35.00,Ready to enter,no,yes,,"Printed name fits C106395, same ZIP, no close second record",asks for no more mail
+SCAN-0063,C107204,0.97,High,slip_id,26HOL-DM,30.00,Ready to enter,no,yes,,Printed slip ID gives C107204 and the printed name fits that record,
+SCAN-0064,NEW,,No match found,new,26HOL-DM,85.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C106702 at 0%); Possible new donor,
+SCAN-0065,C106657,0.99,High,name_zip,26HOL-DM,85.00,Ready to enter,no,yes,,"Printed name fits C106657, same ZIP, no close second record",asks for no more mail
+SCAN-0066,C104445,0.99,High,name_zip,26HOL-DM,75.00,Ready to enter,no,yes,,"Printed name fits C104445, same ZIP, no close second record",
+SCAN-0067,C107690,0.50,Low,slip_id,26HOL-DM,195.00,Needs a person,yes,no,slip ID against printed name,"Slip points to C107690 but the printed name differs; first name and ZIP match, so this may be a name change; by name alone no record is close, so this may be a new donor",
+SCAN-0068,C105981,0.98,High,name_zip,26HOL-DM,90.00,Ready to enter,no,yes,,"Printed name fits C105981, same ZIP, no close second record",gift designation written on slip
+SCAN-0069,C105117,0.50,Low,slip_id,26HOL-DM,105.00,Needs a person,yes,no,slip ID against printed name,"Slip points to C105117 but the printed name differs; first name and ZIP match, so this may be a name change; by name alone the nearest record is C106092 (95%)",asks about monthly giving
+SCAN-0070,C105204,0.99,High,name_zip,26HOL-DM,225.00,Ready to enter,no,yes,,"Printed name fits C105204, same ZIP, no close second record",gift designation written on slip
+SCAN-0071,C106943,0.99,High,barcode,26HOL-DM,355.00,Ready to enter,no,yes,,Barcode gives C106943 and the printed name fits that record,
+SCAN-0072,NEW,,No match found,new,26HOL-DM,125.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C107618 at 0%); Possible new donor,asks about monthly giving
+SCAN-0073,C105780,0.99,High,name_zip,26HOL-DM,165.00,Ready to enter,no,yes,,"Printed name fits C105780, same ZIP, no close second record",
+SCAN-0074,C107685,0.99,High,barcode,26HOL-DM,85.00,Ready to enter,no,yes,,Barcode gives C107685 and the printed name fits that record,asks for no more mail
+SCAN-0075,C105202,0.99,High,name_zip,UNSOL,65.00,Needs a person,yes,no,reply slip missing,"Printed name fits C105202, same ZIP, no close second record; No reply slip, appeal set to UNSOL",
+SCAN-0076,NEW,,No match found,new,26HOL-DM,115.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C106835 at 0%); Possible new donor,
+SCAN-0077,NEW,,No match found,new,UNSOL,65.00,Needs a person,yes,no,reply slip missing,"No donor record is close to the printed name and ZIP (nearest C104220 at 0%); Possible new donor; No reply slip, appeal set to UNSOL",
+SCAN-0078,NEW,,No match found,new,26HOL-DM,50.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C105435 at 0%); Possible new donor,gift designation written on slip
+SCAN-0079,NEW,,No match found,new,26HOL-DM,90.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C104752 at 0%); Possible new donor,asks for no more mail
+SCAN-0080,NEW,,No match found,new,26HOL-DM,25.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C104568 at 0%); Possible new donor,asks for no more mail
+SCAN-0081,NEW,,No match found,new,26HOL-DM,95.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C105703 at 0%); Possible new donor,
+SCAN-0082,C104435,0.99,High,name_zip,UNSOL,25.00,Needs a person,yes,no,reply slip missing,"Printed name fits C104435, same ZIP, no close second record; No reply slip, appeal set to UNSOL",
+SCAN-0083,C104333,0.88,Medium,name_zip,26HOL-DM,50.00,Needs a person,yes,yes,,"Printed name is closest to C104333 (88%, different ZIP); C104842 is also possible (10%); Name match is not certain",asks about monthly giving
+SCAN-0084,NEW,,No match found,new,UNSOL,65.00,Needs a person,yes,no,reply slip missing; amount in numbers against amount in words,"No donor record is close to the printed name and ZIP (nearest C104756 at 14%); Possible new donor; No reply slip, appeal set to UNSOL; Amount in numbers 75.00 differs from written amount 65.00, written amount recorded",
+SCAN-0085,C105845,0.99,High,name_zip,26HOL-DM,60.00,Ready to enter,no,yes,,"Printed name fits C105845, same ZIP, no close second record",
+SCAN-0086,C105518,0.97,High,slip_id,26HOL-DM,375.00,Ready to enter,no,yes,,Printed slip ID gives C105518 and the printed name fits that record,
+SCAN-0087,C105462,0.97,High,slip_id,26HOL-DM,35.00,Needs a person,yes,no,amount in numbers against amount in words,"Printed slip ID gives C105462 and the printed name fits that record; Amount in numbers 45.00 differs from written amount 35.00, written amount recorded",
+SCAN-0088,C104722,0.97,High,slip_id,26HOL-DM,250.00,Ready to enter,no,yes,,Printed slip ID gives C104722 and the printed name fits that record,gift designation written on slip
+SCAN-0089,C104543,0.97,High,slip_id,26HOL-DM,55.00,Ready to enter,no,yes,,Printed slip ID gives C104543 and the printed name fits that record,asks about monthly giving
+SCAN-0090,C107573,0.94,Medium,name_zip,26HOL-DM,95.00,Needs a person,yes,yes,,"Printed name is closest to C107573 (95%, different ZIP); Name match is not certain",gift designation written on slip
+SCAN-0091,NEW,,No match found,new,26HOL-DM,65.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C104847 at 0%); Possible new donor,
+SCAN-0092,C104285,0.99,High,barcode,26HOL-DM,150.00,Ready to enter,no,yes,,Barcode gives C104285 and the printed name fits that record,gift designation written on slip
+SCAN-0093,C104745,0.99,High,name_zip,26HOL-DM,80.00,Ready to enter,no,yes,,"Printed name fits C104745, same ZIP, no close second record",
+SCAN-0094,C107122,0.99,High,name_zip,26HOL-DM,65.00,Ready to enter,no,yes,,"Printed name fits C107122, same ZIP, no close second record",gift designation written on slip
+SCAN-0095,C107618,0.97,High,slip_id,26HOL-DM,60.00,Ready to enter,no,yes,,Printed slip ID gives C107618 and the printed name fits that record,
+SCAN-0096,C105661,0.73,Medium,name_zip,26HOL-DM,60.00,Needs a person,yes,yes,,"Printed name is closest to C105661 (73%, same ZIP); Name match is not certain",
+SCAN-0097,C105592,0.97,High,slip_id,26HOL-DM,180.00,Ready to enter,no,yes,,Printed slip ID gives C105592 and the printed name fits that record,asks for no more mail
+SCAN-0098,C106056,0.97,High,slip_id,26HOL-DM,320.00,Ready to enter,no,yes,,Printed slip ID gives C106056 and the printed name fits that record,address change
+SCAN-0099,C105024,0.97,High,slip_id,26HOL-DM,20.00,Ready to enter,no,yes,,Printed slip ID gives C105024 and the printed name fits that record,
+SCAN-0100,C105282,0.99,High,barcode,26HOL-DM,60.00,Ready to enter,no,yes,,Barcode gives C105282 and the printed name fits that record,
+SCAN-0101,C104957,0.99,High,name_zip,UNSOL,15.00,Needs a person,yes,no,reply slip missing,"Printed name fits C104957, same ZIP, no close second record; No reply slip, appeal set to UNSOL",
+SCAN-0102,C105181,0.99,High,name_zip,UNSOL,195.00,Needs a person,yes,no,reply slip missing,"Printed name fits C105181, same ZIP, no close second record; No reply slip, appeal set to UNSOL",
+SCAN-0103,C107097,0.99,High,name_zip,UNSOL,90.00,Needs a person,yes,no,reply slip missing,"Printed name fits C107097, same ZIP, no close second record; No reply slip, appeal set to UNSOL",
+SCAN-0104,C105732,0.99,High,barcode,26HOL-DM,25.00,Ready to enter,no,yes,,Barcode gives C105732 and the printed name fits that record,address change
+SCAN-0105,C107588,0.99,High,barcode,26HOL-DM,100.00,Needs a person,yes,no,amount in numbers against amount in words,"Barcode gives C107588 and the printed name fits that record; Amount in numbers 110.00 differs from written amount 100.00, written amount recorded",asks about monthly giving
+SCAN-0106,C104903,0.99,High,barcode,26HOL-DM,30.00,Needs a person,yes,no,amount in numbers against amount in words,"Barcode gives C104903 and the printed name fits that record; Amount in numbers 40.00 differs from written amount 30.00, written amount recorded",
+SCAN-0107,C105265,0.99,High,barcode,26HOL-DM,75.00,Ready to enter,no,yes,,Barcode gives C105265 and the printed name fits that record,
+SCAN-0108,C105565,0.97,High,slip_id,26HOL-DM,35.00,Ready to enter,no,yes,,Printed slip ID gives C105565 and the printed name fits that record,asks for no more mail
+SCAN-0109,C105619,0.97,High,slip_id,26HOL-DM,180.00,Ready to enter,no,yes,,Printed slip ID gives C105619 and the printed name fits that record,
+SCAN-0110,C105187,0.50,Low,slip_id,26HOL-DM,270.00,Needs a person,yes,no,slip ID against printed name,"Slip points to C105187 but the printed name differs; first name and ZIP match, so this may be a name change; by name alone no record is close, so this may be a new donor",
+SCAN-0111,NEW,,No match found,new,26HOL-DM,80.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C106692 at 0%); Possible new donor,
+SCAN-0112,C106356,0.97,High,slip_id,26HOL-DM,50.00,Ready to enter,no,yes,,Printed slip ID gives C106356 and the printed name fits that record,
+SCAN-0113,C104357,0.97,High,slip_id,26HOL-DM,145.00,Ready to enter,no,yes,,Printed slip ID gives C104357 and the printed name fits that record,
+SCAN-0114,C105008,0.97,High,slip_id,26HOL-DM,115.00,Ready to enter,no,yes,,Printed slip ID gives C105008 and the printed name fits that record,asks for no more mail
+SCAN-0115,C105754,0.47,Low,name_zip,UNSOL,45.00,Needs a person,yes,no,reply slip missing,"Printed name is closest to C105754 (48%, same ZIP); C106485 is also possible (48%); Name match is not certain; No reply slip, appeal set to UNSOL",
+SCAN-0116,NEW,,No match found,new,26HOL-DM,55.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C106969 at 0%); Possible new donor,
+SCAN-0117,NEW,,No match found,new,UNSOL,35.00,Needs a person,yes,no,reply slip missing,"No donor record is close to the printed name and ZIP (nearest C106489 at 0%); Possible new donor; No reply slip, appeal set to UNSOL",
+SCAN-0118,NEW,,No match found,new,26HOL-DM,30.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C104320 at 0%); Possible new donor,
+SCAN-0119,NEW,,No match found,new,26HOL-DM,20.00,Needs a person,yes,yes,,No donor record is close to the printed name and ZIP (nearest C104822 at 0%); Possible new donor,address change
+SCAN-0120,NEW,,No match found,new,UNSOL,30.00,Needs a person,yes,no,reply slip missing,"No donor record is close to the printed name and ZIP (nearest C106104 at 0%); Possible new donor; No reply slip, appeal set to UNSOL",

@@ -1,0 +1,23 @@
+[project]
+name = "checks"
+version = "0.1.0"
+description = "Local, offline reader for donation checks (synthetic test data only)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pillow>=10",
+    "numpy>=1.26",
+    "ocrmac>=1.0",
+    "scikit-learn>=1.5",
+]
+
+[dependency-groups]
+# Optional second reader. Not needed for the demo path.
+trocr = [
+    "torch>=2.2",
+    "transformers>=4.44",
+    "huggingface-hub>=0.24",
+]
+
+[tool.uv]
+package = false
+default-groups = []

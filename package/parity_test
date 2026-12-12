@@ -1,0 +1,3 @@
+#!/bin/sh
+# Parity test for the offline check matcher. Needs node.
+exec node "$(dirname "$0")/parity_test.mjs" "$@"

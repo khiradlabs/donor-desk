@@ -1,0 +1,133 @@
+date,time,partner_id,channel,reason,minutes,handed_to,resolved_same_day
+2026-11-30,10:33,P-036,Phone,Can I get more protein / milk?,8,Transportation,yes
+2026-11-30,15:33,P-054,Phone,Missed an announcement,15,,no
+2026-11-30,11:47,P-066,Text,Want to change an order already sent,15,Warehouse,yes
+2026-11-30,12:47,P-049,Phone,Where is the truck?,15,,yes
+2026-11-30,16:05,P-031,Phone,Where is the truck?,2,,yes
+2026-11-30,08:12,P-053,Phone,Order is short on the truck,8,,yes
+2026-11-30,09:33,P-007,Text,Portal timed out / lost my cart,6,Transportation,yes
+2026-11-30,15:47,P-020,Text,"What is this item? (no photo, unclear name)",6,,no
+2026-11-30,10:12,P-039,Text,Portal timed out / lost my cart,8,,yes
+2026-11-30,15:05,P-021,Phone,Item I ordered disappeared from my order,6,,yes
+2026-12-01,13:47,P-058,Email,Want to change an order already sent,10,,yes
+2026-12-01,08:12,P-046,Text,Portal timed out / lost my cart,3,,yes
+2026-12-01,12:58,P-080,Phone,Missed an announcement,4,Transportation,yes
+2026-12-01,15:12,P-026,Phone,Order is short on the truck,3,,yes
+2026-12-01,11:47,P-023,Phone,"What is this item? (no photo, unclear name)",8,,no
+2026-12-01,14:12,P-017,Phone,Where is the truck?,10,,yes
+2026-12-01,16:58,P-014,Phone,Order is short on the truck,2,,yes
+2026-12-01,12:47,P-049,Text,Want to change an order already sent,4,,no
+2026-12-01,11:47,P-054,Text,Item I ordered disappeared from my order,8,,yes
+2026-12-01,10:47,P-018,Phone,Want to change an order already sent,3,Backpack program,yes
+2026-12-02,15:05,P-055,Text,Can I get more protein / milk?,3,,yes
+2026-12-02,15:47,P-012,Email,Item I ordered disappeared from my order,10,,yes
+2026-12-02,14:47,P-047,Phone,Item I ordered disappeared from my order,3,,yes
+2026-12-02,15:05,P-045,Text,Can I get more protein / milk?,5,Backpack program,yes
+2026-12-02,16:47,P-045,Text,Portal timed out / lost my cart,8,,yes
+2026-12-02,12:05,P-024,Text,Where is the truck?,2,,yes
+2026-12-02,11:58,P-078,Phone,"What is this item? (no photo, unclear name)",15,,yes
+2026-12-02,08:58,P-036,Phone,Where is the truck?,6,Warehouse,yes
+2026-12-02,08:12,P-056,Text,Where is the truck?,10,Backpack program,yes
+2026-12-02,13:20,P-052,Phone,Want to change an order already sent,6,Backpack program,yes
+2026-12-02,14:20,P-060,Text,"What is this item? (no photo, unclear name)",4,,yes
+2026-12-02,11:33,P-037,Phone,"What is this item? (no photo, unclear name)",3,Warehouse,no
+2026-12-03,16:33,P-014,Text,Missed an announcement,8,Warehouse,yes
+2026-12-03,16:47,P-080,Text,Want to change an order already sent,6,Warehouse,yes
+2026-12-03,13:05,P-038,Text,Want to change an order already sent,10,Backpack program,yes
+2026-12-03,15:12,P-023,Text,Portal timed out / lost my cart,4,Transportation,yes
+2026-12-03,10:12,P-086,Phone,Order is short on the truck,3,Transportation,yes
+2026-12-03,11:33,P-035,Text,Item I ordered disappeared from my order,6,,yes
+2026-12-03,10:47,P-085,Phone,Where is the truck?,2,,yes
+2026-12-03,09:47,P-061,Phone,Missed an announcement,10,,yes
+2026-12-03,13:20,P-010,Text,Portal timed out / lost my cart,4,,no
+2026-12-03,13:58,P-010,Phone,Portal timed out / lost my cart,3,Warehouse,yes
+2026-12-03,13:05,P-056,Phone,Want to change an order already sent,15,,yes
+2026-12-03,09:05,P-024,Text,Missed an announcement,10,,no
+2026-12-03,12:47,P-031,Phone,Can I get more protein / milk?,2,,yes
+2026-12-03,13:05,P-049,Phone,Item I ordered disappeared from my order,2,,no
+2026-12-04,09:58,P-068,Text,Want to change an order already sent,5,Transportation,no
+2026-12-04,10:20,P-028,Email,Where is the truck?,4,Transportation,no
+2026-12-04,11:20,P-081,Text,"What is this item? (no photo, unclear name)",2,Warehouse,yes
+2026-12-04,16:58,P-071,Email,Portal timed out / lost my cart,2,,yes
+2026-12-04,12:05,P-045,Text,Where is the truck?,15,,no
+2026-12-04,11:20,P-072,Phone,Where is the truck?,15,,yes
+2026-12-04,13:12,P-018,Phone,Where is the truck?,2,,yes
+2026-12-04,10:20,P-001,Phone,Want to change an order already sent,3,,yes
+2026-12-04,08:58,P-015,Phone,Want to change an order already sent,3,Benefits help,yes
+2026-12-04,09:47,P-061,Phone,Want to change an order already sent,2,Backpack program,no
+2026-12-04,12:12,P-065,Email,Want to change an order already sent,5,Warehouse,yes
+2026-12-04,14:20,P-011,Phone,Can I get more protein / milk?,15,Transportation,yes
+2026-12-04,15:20,P-005,Phone,"What is this item? (no photo, unclear name)",5,Warehouse,yes
+2026-12-04,12:05,P-067,Phone,"What is this item? (no photo, unclear name)",10,Benefits help,no
+2026-12-04,12:33,P-072,Phone,Portal timed out / lost my cart,15,Warehouse,yes
+2026-12-04,08:05,P-009,Phone,Item I ordered disappeared from my order,4,,yes
+2026-12-04,11:58,P-018,Email,Order is short on the truck,5,Transportation,no
+2026-12-07,13:58,P-041,Phone,Order is short on the truck,4,Backpack program,yes
+2026-12-07,12:20,P-053,Phone,"What is this item? (no photo, unclear name)",3,,yes
+2026-12-07,15:47,P-066,Phone,Item I ordered disappeared from my order,10,Warehouse,yes
+2026-12-07,09:12,P-056,Phone,Item I ordered disappeared from my order,8,Warehouse,no
+2026-12-07,14:20,P-010,Phone,Item I ordered disappeared from my order,5,Benefits help,no
+2026-12-07,14:58,P-044,Text,Can I get more protein / milk?,10,,yes
+2026-12-07,14:47,P-022,Email,Want to change an order already sent,2,,yes
+2026-12-07,11:05,P-049,Text,Item I ordered disappeared from my order,4,,yes
+2026-12-07,10:58,P-006,Text,"What is this item? (no photo, unclear name)",10,,yes
+2026-12-07,12:20,P-063,Phone,Order is short on the truck,10,,yes
+2026-12-07,12:58,P-010,Phone,Where is the truck?,15,,yes
+2026-12-07,10:12,P-002,Email,"What is this item? (no photo, unclear name)",5,,no
+2026-12-07,13:33,P-061,Phone,Item I ordered disappeared from my order,2,Benefits help,no
+2026-12-07,11:33,P-005,Text,Can I get more protein / milk?,10,Warehouse,yes
+2026-12-08,08:33,P-036,Text,Want to change an order already sent,4,Transportation,no
+2026-12-08,12:20,P-055,Email,Want to change an order already sent,4,,yes
+2026-12-08,08:58,P-024,Phone,Item I ordered disappeared from my order,8,Backpack program,yes
+2026-12-08,08:20,P-017,Text,Item I ordered disappeared from my order,6,Warehouse,yes
+2026-12-08,12:33,P-047,Phone,Item I ordered disappeared from my order,4,Warehouse,no
+2026-12-08,08:58,P-042,Phone,Item I ordered disappeared from my order,10,,no
+2026-12-08,09:47,P-008,Phone,Want to change an order already sent,8,Backpack program,yes
+2026-12-08,08:12,P-059,Phone,Where is the truck?,2,Warehouse,yes
+2026-12-08,15:47,P-039,Email,Portal timed out / lost my cart,5,,yes
+2026-12-08,15:33,P-058,Phone,Item I ordered disappeared from my order,3,,yes
+2026-12-08,11:33,P-043,Phone,Want to change an order already sent,15,Backpack program,no
+2026-12-08,12:33,P-044,Text,Want to change an order already sent,5,,yes
+2026-12-08,09:20,P-049,Phone,Where is the truck?,3,,yes
+2026-12-08,08:33,P-016,Phone,Item I ordered disappeared from my order,4,,yes
+2026-12-08,11:47,P-022,Email,Item I ordered disappeared from my order,5,Warehouse,yes
+2026-12-08,10:12,P-054,Phone,Item I ordered disappeared from my order,6,,no
+2026-12-09,13:58,P-045,Phone,Order is short on the truck,2,Backpack program,yes
+2026-12-09,13:47,P-081,Phone,Item I ordered disappeared from my order,3,,no
+2026-12-09,15:12,P-071,Phone,Missed an announcement,8,,yes
+2026-12-09,09:33,P-005,Phone,Missed an announcement,10,Warehouse,no
+2026-12-09,13:05,P-022,Text,Order is short on the truck,8,Backpack program,yes
+2026-12-09,11:20,P-047,Phone,Order is short on the truck,3,,yes
+2026-12-09,13:33,P-047,Email,"What is this item? (no photo, unclear name)",15,,yes
+2026-12-09,08:05,P-065,Email,Want to change an order already sent,6,,yes
+2026-12-09,12:12,P-014,Phone,Portal timed out / lost my cart,15,Warehouse,yes
+2026-12-10,14:20,P-005,Phone,Portal timed out / lost my cart,10,,yes
+2026-12-10,09:47,P-015,Phone,Item I ordered disappeared from my order,5,Benefits help,no
+2026-12-10,11:47,P-054,Email,Want to change an order already sent,3,,yes
+2026-12-10,10:12,P-088,Text,Want to change an order already sent,6,Benefits help,no
+2026-12-10,12:47,P-025,Phone,Want to change an order already sent,8,Transportation,yes
+2026-12-10,10:12,P-063,Text,Where is the truck?,5,Transportation,no
+2026-12-10,12:33,P-071,Text,Want to change an order already sent,2,,yes
+2026-12-10,12:58,P-019,Phone,Item I ordered disappeared from my order,3,,yes
+2026-12-10,14:33,P-017,Phone,Item I ordered disappeared from my order,2,,yes
+2026-12-10,09:47,P-039,Phone,Want to change an order already sent,2,Backpack program,yes
+2026-12-10,12:47,P-087,Text,Missed an announcement,4,Backpack program,yes
+2026-12-10,16:12,P-031,Phone,Order is short on the truck,10,,no
+2026-12-10,08:20,P-072,Phone,Order is short on the truck,3,,yes
+2026-12-10,14:05,P-064,Phone,Where is the truck?,6,Warehouse,yes
+2026-12-10,16:33,P-020,Phone,Order is short on the truck,15,,yes
+2026-12-10,16:20,P-005,Email,Where is the truck?,2,Warehouse,yes
+2026-12-10,10:12,P-012,Phone,"What is this item? (no photo, unclear name)",8,,yes
+2026-12-11,12:05,P-020,Phone,Missed an announcement,3,Warehouse,yes
+2026-12-11,09:33,P-008,Phone,Where is the truck?,8,,yes
+2026-12-11,16:05,P-022,Phone,Item I ordered disappeared from my order,2,,yes
+2026-12-11,13:33,P-034,Text,"What is this item? (no photo, unclear name)",8,Warehouse,yes
+2026-12-11,08:47,P-044,Phone,Want to change an order already sent,10,,yes
+2026-12-11,13:47,P-065,Phone,Item I ordered disappeared from my order,15,Warehouse,yes
+2026-12-11,11:20,P-070,Text,Want to change an order already sent,8,Warehouse,no
+2026-12-11,11:33,P-017,Phone,Want to change an order already sent,5,Transportation,yes
+2026-12-11,09:05,P-066,Phone,Item I ordered disappeared from my order,10,,no
+2026-12-11,16:33,P-038,Phone,Missed an announcement,10,,no
+2026-12-11,16:47,P-028,Phone,Where is the truck?,4,,yes
+2026-12-11,12:33,P-041,Text,Where is the truck?,8,Benefits help,yes
+2026-12-11,14:47,P-086,Text,Want to change an order already sent,8,,yes

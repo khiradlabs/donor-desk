@@ -7,6 +7,17 @@ Event: Claude Code Impact Lab, Saturday 2026-12-12, University of Houston.
 
 A working web app that answers food bank problem 2, donor outreach. It ranks donors by chance of giving again, explains each rank, and drafts the outreach message. A forecast of next month's pantry orders is the second module. Both are planned. The forecast is cut at 1:00 PM if it is not working.
 
+## The four moves that set this apart
+
+Every session keeps these in view. Order is by priority.
+
+1. **Rank by value at risk, not by likelihood.** A donor almost sure to give needs no call. The call list holds "winnable" donors only and sorts them by value at risk. Value at risk = (1 - return probability) x expected yearly gift. Segments: safe (probability 0.75 or more), winnable (0.15 to 0.75), long gone (under 0.15). The thresholds are a starting rule, not a tested one. The app must say "value at risk". It must never say "proven effect of a call", because we have no records of past calls.
+2. **Time machine proof.** Train on gifts up to 2025-11-30. Take the model's top 100 names. Count how many gave in the next 12 months, next to 100 names picked at random. Show both counts on screen.
+3. **Forecast joined to the ask.** The donor page header shows next month's forecast need in pounds. Claude's draft message cites that need. If the forecast is cut at 1:00 PM, the header and the citation are removed.
+4. **Usable on Monday.** One button exports the call list as CSV. One print view fits a page. Staff can upload a donor file in the canonical schema and get a list back.
+
+Meals figure: if food bank staff give their own "meals per dollar" number, set it in `.env` as `MEALS_PER_DOLLAR` and show value in meals. If unset, show dollars only. Never invent it.
+
 ## Constraints
 
 - Submission closes 3:30 PM. Feature freeze 2:15 PM. Recording starts 2:45 PM. Submit by 3:15 PM.
@@ -59,13 +70,13 @@ Each session reads this file and WRITEUP.md first.
 
 **Session 1, intake.** Read the food bank's sample files. Write `intake/map.py` that converts them into the canonical CSV files under `data/working/`. Where a column is missing, fill from `data/synthetic/` and print what was filled. Done when: `uv run intake/map.py` writes six CSV files that pass a schema check, and the output lists every filled column.
 
-**Session 2, donor model.** Build features from gifts before an as-of date (recency, frequency, amounts, December habit, recurring). Train a gradient boosting classifier with a time split. Score every donor as of 2026-11-30. Write plain-language reasons from the strongest features per donor. Start from `prep/check_synthetic.py`. Done when: `artifacts/donor_scores.json` validates against the sample shape, and the script prints AUC and top-tenth lift against a recency-only rule.
+**Session 2, donor model.** Build features from gifts before an as-of date (recency, frequency, amounts, December habit, recurring). Train a gradient boosting classifier with a time split. Score every donor as of 2026-11-30. Add the segment and value at risk (move 1). Run the time machine backtest (move 2) and write it into the same file. Write plain-language reasons from the strongest features per donor. Start from `prep/check_synthetic.py`. Done when: `artifacts/donor_scores.json` validates against the sample shape, and the script prints AUC and top-tenth lift against a recency-only rule.
 
 **Session 3, forecast (cut at 1:00 PM if not working).** Monthly pounds per agency and category. Forecast December 2026 with lag features. Give a low and high range. Done when: `artifacts/forecast.json` validates against the sample shape, and the script prints its error next to "same month last year". If it does not beat that baseline, say so in the output.
 
-**Session 4, app.** FastAPI app in `app/`. Page 1: ranked donor list with filters, reasons, and a "Draft message" button. Page 2: forecast chart and table. A visible "synthetic data" label on every page. It loads `artifacts/*.json` and falls back to `contracts/*.sample.json`. Done when: both pages render in the browser with no console errors, checked by screenshot.
+**Session 4, app.** FastAPI app in `app/`. Page 1: call list of winnable donors sorted by value at risk, with filters, reasons, a "Draft message" button, the time machine panel, CSV export and a print view. A file upload re-runs the list. Page 2: forecast chart and table. A visible "synthetic data" label on every page. It loads `artifacts/*.json` and falls back to `contracts/*.sample.json`. Done when: both pages render in the browser with no console errors, checked by screenshot.
 
-**Session 5, drafting and demo.** `drafting/draft.py` takes one donor record and returns a short outreach message through the Claude API. It must also run with no API key, from a fixed stub, so the app works before credits are claimed. Then write `demo/script.md` for the 90-second video and run the final end-to-end check at 2:15 PM. Done when: a draft appears in the app for a real key and for the stub, and the full flow runs from a clean start with one command.
+**Session 5, drafting and demo.** `drafting/draft.py` takes one donor record, plus the forecast need when present, and returns a short outreach message through the Claude API. It must also run with no API key, from a fixed stub, so the app works before credits are claimed. Then write `demo/script.md` for the 90-second video and run the final end-to-end check at 2:15 PM. Done when: a draft appears in the app for a real key and for the stub, and the full flow runs from a clean start with one command.
 
 ## Final check (before recording)
 

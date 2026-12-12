@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Donor Desk demo cards</title>
+<style>
+html,body{margin:0;height:100%;background:#1f3350;color:#fff;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+section{display:none;height:100vh;box-sizing:border-box;padding:70px 90px 130px;flex-direction:column;justify-content:center}
+section.on{display:flex}
+h1{font-size:76px;margin:0 0 14px;letter-spacing:-1px} h2{font-size:46px;margin:0 0 26px}
+p{font-size:30px;line-height:1.4;margin:8px 0;color:#d8e2f1} .tag{display:inline-block;background:#8ed81f;color:#1f3350;font-weight:700;font-size:22px;padding:6px 14px;border-radius:6px;margin-bottom:26px}
+.big{display:flex;gap:28px;margin-top:18px} .n{background:#324a6d;border-radius:14px;padding:22px 30px;flex:1}
+.n b{display:block;font-size:68px;color:#8ed81f} .n span{font-size:24px;color:#d8e2f1}
+.flow{display:flex;align-items:center;gap:18px;margin-top:26px;font-size:28px}
+.flow div{background:#324a6d;border-radius:12px;padding:18px 22px} .flow i{font-style:normal;color:#8ed81f;font-size:36px}
+.no{border:3px solid #8ed81f;border-radius:14px;padding:18px 26px;margin-top:26px;font-size:32px;color:#fff}
+small{font-size:22px;color:#9fb3d1;margin-top:26px;display:block}
+</style></head><body>
+<section id="s01"><span class="tag">Houston Claude Code Impact Lab · December 12, 2026</span><h1>Donor Desk</h1><p>Two problems, one desk</p><p>Problem 4, track B: mailed checks &nbsp;·&nbsp; Problem 2: donors to call</p><p>For the Montgomery County Food Bank</p><p style="margin-top:22px;color:#fff;font-weight:600">Faraz Syed &nbsp;·&nbsp; Khirad Labs</p><small>Sample data only. Everything shown is invented. Voiceover is an AI-generated voice.</small></section>
+<section id="s02"><span class="tag">Problem 1 of 2 · Mailed checks</span><h2>The problem today</h2><div class="big"><div class="n"><b>85</b><span>checks in one holiday mailing</span></div><div class="n"><b>By hand</b><span>each check matched to a donor and typed into Raiser's Edge</span></div></div><div class="no">Donor names cannot go into Claude, so no cloud AI could help. We trained our own model.</div><small>Source: the food bank's problem brief</small></section>
+<section id="s04" style="padding-top:40px"><h2 style="margin-bottom:6px">Both are machine learning</h2><p style="font-size:25px;margin:0 0 12px">A chatbot is the generalist. Our model is the specialist.</p>
+<style>.vs{border-collapse:collapse;width:100%;font-size:26px}.vs th{font-size:23px;text-align:left;padding:9px 16px;color:#9fb3d1;font-weight:600}.vs td{padding:11px 16px;border-top:1px solid #4a638a}.vs td:first-child{color:#9fb3d1;width:26%}.vs td:nth-child(2){color:#d8e2f1;width:34%}.vs td:nth-child(3){color:#fff;font-weight:700;background:#324a6d}.vs th:nth-child(3){color:#8ed81f;background:#324a6d;border-radius:10px 10px 0 0}</style>
+<table class="vs"><tr><th></th><th>A chatbot (LLM): the generalist</th><th>Our model: the specialist, built for one job</th></tr>
+<tr><td>Where it runs</td><td>At an AI company, online</td><td>On your laptop, with no internet</td></tr>
+<tr><td>Donor names</td><td>One way: mask names going out, unmask coming back</td><td>Nothing to mask. They never leave the building</td></tr>
+<tr><td>Cost</td><td>A fee for every use</td><td>Nothing per check</td></tr>
+<tr><td>Same answer twice?</td><td>Not always</td><td>Always</td></tr>
+<tr><td>How sure is it?</td><td>No number you can rely on</td><td>A number: 95% or more means ready</td></tr></table>
+<small style="margin-top:14px">Under the hood: 150 decision trees reading 17 signals. Small enough to live inside one web page.</small></section>
+<section id="s05"><h2>The food bank owns it, and it gets better</h2>
+<style>.g4{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}.g4 div{background:#324a6d;border-radius:14px;padding:18px 24px}.g4 b{display:block;font-size:31px;color:#8ed81f;margin-bottom:6px}.g4 span{font-size:23px;color:#d8e2f1;line-height:1.35}</style>
+<div class="g4"><div><b>No chatbot needed</b><span>No subscription. No AI company changing versions under you.</span></div>
+<div><b>Any ordinary laptop</b><span>No special hardware. One web page, opened in a browser.</span></div>
+<div><b>Learns from your own list</b><span>It trained on damaged copies of the donor names. No real check data was needed.</span></div>
+<div><b>Room to grow</b><span>Add new signals. Retrain on better data. It can improve every year.</span></div></div>
+<small>Retraining on staff-confirmed matches is a next step. It is not built yet.</small></section>
+<section id="s05old"><h2>How the model learned, with no real data</h2>
+<style>.nm{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin-top:8px;font-size:27px}.nm div{background:#324a6d;border-radius:10px;padding:13px 20px}.nm b{color:#8ed81f}.nm em{font-style:normal;color:#9fb3d1;font-size:21px;display:block}</style>
+<p>Donor file: <b style="color:#fff">Jordan and Riley Sample, 77301</b> &nbsp;<span style="font-size:22px;color:#9fb3d1">(invented name)</span></p>
+<div class="nm"><div><b>J. Sample</b><em>initial only</em></div><div><b>Riley Sample</b><em>one spouse</em></div><div><b>Sample, Jordan</b><em>swapped order</em></div><div><b>Jordan Sampel</b><em>typo</em></div><div><b>Sample Family Trust</b><em>trust</em></div><div><b>Jordan Samples, 77304</b><em>a different donor: the near miss</em></div></div>
+<div class="no" style="font-size:25px">150 decision trees · 17 signals · 1,274 made-up test checks: 2 wrong of 677 ready</div></section>
+<section id="p2a"><span class="tag">Problem 2 of 2 · Donors to call</span><h2>The problem today</h2><div class="big"><div class="n"><b>906</b><span>donors in the sample file</span></div><div class="n"><b>3 days</b><span>a week: one part-time coordinator</span></div></div><div class="no">Who is worth a call this week, and why?</div><small>Source: the food bank's problem brief. Output is donor IDs only. Staff look the names up in Raiser's Edge.</small></section>
+<section id="p2d"><span class="tag">Problem 2 · Does the model work?</span><h2>We tested it on the past</h2>
+<p style="font-size:27px">We hid last year's gifts. Each method picked 25 donors it expected to give again. Then we looked.</p>
+<style>.bar{display:flex;align-items:center;gap:18px;margin:13px 0;font-size:28px}.bar span{width:250px}.bar div{height:46px;border-radius:8px;background:#6f89b3}.bar b{font-size:32px}.bar.m div{background:#8ed81f}.bar.m b{color:#8ed81f}</style>
+<div class="bar m"><span>Our model</span><div style="width:598px"></div><b>23 of 25 right</b></div>
+<div class="bar"><span>A simple rule</span><div style="width:442px"></div><b>17 of 25 right</b></div>
+<div class="bar"><span>Random picks</span><div style="width:234px"></div><b>9 of 25 right</b></div>
+<small>Invented sample data. The simple rule is "most recent givers first". A real test needs the food bank's own history.</small></section>
+<section id="s11"><h2>Built by Claude Code, run without it</h2><div class="flow"><div>Claude Code built both models today:<br>training data, tests, page, guide</div><i>→</i><div>They run on the laptop:<br>plain code and 150 decision trees</div></div><div class="no">When it runs, no AI service sees a donor name.</div><small>The page forbids every network connection. The browser enforces it.</small></section>
+<section id="s12"><h2>What is real, what is faked</h2>
+<div class="big" style="margin-top:6px"><div class="n" style="padding:20px 26px"><b style="font-size:34px">Real</b><span style="font-size:25px;line-height:1.45">Both models run today, offline.<br>Scored against the organizers' answer key.<br>Code, guide and trial plan are in the repo.</span></div>
+<div class="n" style="padding:20px 26px"><b style="font-size:34px">Faked or not solved</b><span style="font-size:25px;line-height:1.45">All data is invented.<br>Reading a paper check is not solved.<br>No real donor has been scored.</span></div></div>
+<div class="no">Next step: one real deposit day, side by side with hand entry.</div></section>
+<section id="s13"><span class="tag">For the Development team · two problems, two models</span><h1 style="font-size:60px">Monday's checks start sorted. The week's call list is ready.</h1><p>Machine learning, offline · 72 of 120 ready · 0 wrong on the sample</p><p>github.com/khiradlabs/donor-desk</p><small>Scored on the organizers' invented sample, not on real checks. A person types every gift.</small></section>
+<script>function show(){const id=location.hash.slice(1)||'s01';document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id))}addEventListener('hashchange',show);show()</script>
+</body></html>

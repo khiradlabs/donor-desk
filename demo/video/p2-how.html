@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Weekly call list: how it works</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<style>
+body{margin:0;background:#f6f8fb;color:#16243a;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+main{width:1200px;margin:0 auto;padding:64px 0 22px}
+h1{font-size:30px;margin:0 0 4px;color:#324a6d} .sub{font-size:17px;color:#55657c;margin:0 0 18px}
+.row{display:flex;align-items:stretch;gap:0}
+.st{flex:1;background:#fff;border:3px solid #d5dde8;border-radius:14px;padding:14px 14px 12px;opacity:.72;transition:all .45s;min-height:150px}
+.st.seen{opacity:.9;border-color:#9fb3d1}
+.st.on{opacity:1;border-color:#324a6d;box-shadow:0 8px 22px rgba(28,61,110,.25);transform:translateY(-6px);background:#f3fbe6}
+.st b{display:block;font-size:19px;color:#324a6d;margin-bottom:6px} .st span{font-size:15.5px;line-height:1.35;display:block}
+.st .k{display:inline-block;background:#324a6d;color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;text-align:center;font-size:15px;font-weight:700;margin-bottom:8px}
+.ar{width:34px;display:flex;align-items:center;justify-content:center;font-size:30px;color:#c3cedd;transition:color .4s} .ar.on{color:#5fa300}
+.math{margin:20px auto 0;display:flex;gap:14px;align-items:center;justify-content:center;font-size:24px;opacity:.45;transition:opacity .5s}
+.math.on{opacity:1}.math div{background:#fff;border:2px solid #9fb3d1;border-radius:10px;padding:10px 16px;text-align:center}
+.math div em{display:block;font-style:normal;font-size:14px;color:#55657c}.math .r{background:#324a6d;color:#fff;border-color:#324a6d}.math .r em{color:#cfdcf0}
+.cap{margin-top:20px;background:#fff;border-left:8px solid #71c000;border-radius:10px;padding:14px 20px;display:flex;gap:16px;align-items:center;min-height:70px}
+.cap i{font-style:normal;background:#71c000;color:#12233f;font-weight:800;font-size:24px;border-radius:50%;width:44px;height:44px;line-height:44px;text-align:center;flex:none}
+.cap b{font-size:22px;color:#324a6d;display:block}.cap span{font-size:18px}
+.lab{font-size:14px;color:#55657c;margin-top:12px}
+</style></head><body><main>
+<h1>Weekly call list: how it works, end to end</h1>
+<p class="sub">Problem 2. Everything runs on the laptop. Donor IDs only.</p>
+<div class="row" id="row"></div>
+<div class="math" id="math"><div>62%<em>chance of not giving again</em></div>×<div>$1,200<em>expected yearly gift</em></div>=<div class="r">$744<em>dollars at risk</em></div></div>
+<div class="cap"><i id="n">1</i><div><b id="h"></b><span id="t"></span></div></div>
+<p class="lab">Sample data, all invented. The figures in the sum are an illustration.</p>
+</main><script>
+var S=[["Gift history","Exported from Raiser's Edge by donor ID. No names, no addresses.","Start with giving history","One row per gift, by donor ID. Names stay in Raiser's Edge."],
+["The model","Gradient boosting, trained on past years: who gave again, who stopped.","A model scores each donor","It learns from past years who gave again and who stopped, then gives each donor a chance of giving again."],
+["Dollars at risk","Chance of not giving again, times the expected yearly gift.","Rank by dollars at risk","A large donor who is slipping away ranks above a small donor who is safe."],
+["The rules","Do-not-contact donors are removed. So is anyone reached in the last 30 days.","The food bank's rules apply","The food bank's own rules decide who may be contacted at all."],
+["20 donor IDs","Each with a reason and an action: call, card or visit.","The weekly list","Twenty IDs, sized for one part-time coordinator. Every line says why."],
+["A person calls","Staff look the names up in Raiser's Edge and decide.","A person finishes the job","The list suggests. It writes nothing into Raiser's Edge."]];
+var row=document.getElementById('row');S.forEach(function(s,i){if(i){var a=document.createElement('div');a.className='ar';a.textContent='➜';row.appendChild(a);}
+var d=document.createElement('div');d.className='st';d.innerHTML='<i class="k" style="font-style:normal">'+(i+1)+'</i><b>'+s[0]+'</b><span>'+s[1]+'</span>';row.appendChild(d);});
+function step(i){var st=row.querySelectorAll('.st'),ar=row.querySelectorAll('.ar');st.forEach(function(e,k){e.className='st'+(k===i?' on':k<i?' seen':'');});
+ar.forEach(function(e,k){e.className='ar'+(k<i?' on':'');});document.getElementById('math').className='math'+(i>=2?' on':'');
+document.getElementById('n').textContent=i+1;document.getElementById('h').textContent=S[i][2];document.getElementById('t').textContent=S[i][3];}
+step(0);
+</script></body></html>

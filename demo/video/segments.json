@@ -1,0 +1,86 @@
+[
+ {
+  "id": "s01",
+  "say": "We are Donor Desk. We took two problems: mailed checks, and which donors to call.",
+  "caption": "Donor Desk. Two problems: mailed checks (4B) and donors to call (2).",
+  "dur": 5.645208
+ },
+ {
+  "id": "s02",
+  "say": "Problem one: mailed checks. Dozens arrive a day. Each is matched to a donor and typed in by hand.",
+  "caption": "Problem 1 of 2: mailed checks. Dozens a day, matched to a donor and typed in by hand.",
+  "dur": 6.532625
+ },
+ {
+  "id": "s03",
+  "say": "Here is how it works. Check details go into a spreadsheet. The donor list is exported from Raiser's Edge. Staff drop both files onto one page on the laptop, which cannot reach the internet.",
+  "caption": "How it works: a spreadsheet of check details, plus the donor list from Raiser's Edge, on one offline page.",
+  "dur": 10.703875
+ },
+ {
+  "id": "s03b",
+  "say": "It looks for a donor ID first. If there is none, the model compares the name and ZIP code with every donor. Ninety-five percent sure, and the check is ready. Anything less goes to a person.",
+  "caption": "Matching: donor ID first. If none, the model compares name and ZIP with every donor. 95% sure = ready.",
+  "dur": 9.15925
+ },
+ {
+  "id": "s04",
+  "say": "A chatbot is machine learning too, but a generalist. Ours is a specialist, built for one job. One way to protect donors is to mask every name before it goes to a chatbot. Our model needs no masking, because nothing leaves the laptop. It costs nothing per check, and says how sure it is.",
+  "caption": "A chatbot is a generalist. Ours is a specialist: nothing leaves the laptop, so there is nothing to mask.",
+  "dur": 17.866542
+ },
+ {
+  "id": "s05",
+  "say": "And the food bank owns it. No subscription, no AI company changing versions, no special hardware. And it can keep getting better with more data.",
+  "caption": "The food bank owns it: no subscription, no version changes, no special hardware. It can keep getting better.",
+  "dur": 8.683917
+ },
+ {
+  "id": "s07",
+  "say": "Here it is, running on the sample files. Press match.",
+  "caption": "Here it is running on the sample check file and donor list. Press Match.",
+  "dur": 3.794792
+ },
+ {
+  "id": "s08",
+  "say": "One hundred twenty checks. Seventy-two are ready to enter, and against the answer key, none was wrong. Forty-eight go to a person, each with a reason.",
+  "caption": "120 checks. 72 ready to enter, 0 wrong against the answer key. 48 go to a person, each with a reason.",
+  "dur": 8.298667
+ },
+ {
+  "id": "p2a",
+  "say": "Problem two: which donors to call. One part-time coordinator, and nine hundred donors.",
+  "caption": "Problem 2 of 2: donors to call. One part-time coordinator, 900 donors.",
+  "dur": 5.88425
+ },
+ {
+  "id": "p2b",
+  "say": "What goes in: gift history from Raiser's Edge, by donor ID, with no names. A second model scores each donor's chance of not giving again. Times the donor's yearly gift, that is dollars at risk. The food bank's rules remove anyone who should not be contacted.",
+  "caption": "In: gift history by donor ID, no names. The model scores each donor. Chance of not giving again × yearly gift = dollars at risk.",
+  "dur": 15.679417
+ },
+ {
+  "id": "p2c",
+  "say": "What comes out: twenty donor IDs a week, each with a reason and an action. Staff look up the names and make the calls.",
+  "caption": "Out: 20 donor IDs a week, each with a reason and an action. Staff look up the names and make the calls.",
+  "dur": 7.186708
+ },
+ {
+  "id": "p2d",
+  "say": "To test it, we hid last year's gifts. Of the model's top twenty-five picks, twenty-three gave again.",
+  "caption": "Tested on the past: of the model's top 25 picks, 23 gave again. A simple rule: 17. Random: 9.",
+  "dur": 5.862625
+ },
+ {
+  "id": "s12",
+  "say": "To be clear: all data here is invented, and reading a paper check is not solved yet.",
+  "caption": "All data is invented; reading a paper check is not solved. Next: one real deposit day, side by side.",
+  "dur": 5.702792
+ },
+ {
+  "id": "s13",
+  "say": "Monday's checks start sorted, and the week's call list is ready.",
+  "caption": "For the Development team: Monday's checks start sorted, and the week's call list is ready.",
+  "dur": 4.386208
+ }
+]

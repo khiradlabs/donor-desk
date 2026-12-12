@@ -9,8 +9,9 @@ Out:  artifacts/weekly_call_list.csv      the list staff act on, by donor ID
       artifacts/donor_scores_mcfb.json    every scored donor, by ID
 
 Rules this module keeps:
-    - IDs only. The name and ZIP columns are never loaded, so they cannot reach any output.
-    - No network, no API call. Everything runs on the laptop.
+    - IDs only by default. The name and ZIP columns are not loaded unless staff pass --names.
+    - No network and no API call by default. Everything runs on the laptop. The optional
+      --prospect api lookup is off unless staff turn it on and confirm with --confirm-real-donors.
     - Nothing is written back to Raiser's Edge. A person decides every contact.
     - Never list a donor marked do_not_solicit. Skip anyone staff touched in the last 30 days.
 
@@ -291,8 +292,8 @@ def check_real_lookup_allowed(data, provider, confirmed):
             "search would return real strangers who share a name. Use --prospect mock on sample files.")
     if not confirmed:
         raise SystemExit(
-            f"--prospect {provider.name}: this sends each searched donor's name and ZIP to Anthropic and the "
-            "web. Add --confirm-real-donors only if this is the food bank's real export and the food bank "
+            f"--prospect {provider.name}: this sends each searched donor's name and ZIP to an outside "
+            "lookup service. Add --confirm-real-donors only if this is the food bank's real export and the food bank "
             "has approved sending donor names off this laptop.")
 
 
@@ -582,7 +583,7 @@ def render(out, names):
                    "addresses and ZIP codes are never loaded, and no donor name goes to Claude.")
     if ps["provider"] and ps["sends_names_off_laptop"]:
         privacy = ("The scoring runs on this laptop. The prospect search is NOT local: it sent the name and "
-                   f"ZIP of {ps['donors_searched']} donors to Anthropic and the public web.")
+                   f"ZIP of {ps['donors_searched']} donors to an outside lookup service.")
     rows = "".join(
         f'<tr><td class="c">{r["rank"]}</td><td class="c">{esc(r["suggested_day"])}</td>'
         f'<td class="id">{esc(r["constituent_id"])}</td>'

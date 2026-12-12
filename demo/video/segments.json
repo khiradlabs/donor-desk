@@ -25,15 +25,15 @@
  },
  {
   "id": "s04",
-  "say": "A chatbot is machine learning too, but a generalist. Ours is a specialist, built for one job. One way to protect donors is to mask every name before it goes to a chatbot. Our model needs no masking, because nothing leaves the laptop. It costs nothing per check, and says how sure it is.",
+  "say": "A chatbot is machine learning too, but a generalist. Ours is a specialist, built for one job. One way to protect donors is to mask every name before it goes to a chatbot. Our model needs no masking, because nothing leaves the laptop. And it says how sure it is.",
   "caption": "A chatbot is a generalist. Ours is a specialist: nothing leaves the laptop, so there is nothing to mask.",
-  "dur": 17.866542
+  "dur": 14.903667
  },
  {
   "id": "s05",
-  "say": "And the food bank owns it. No subscription, no AI company changing versions, no special hardware. And it can keep getting better with more data.",
-  "caption": "The food bank owns it: no subscription, no version changes, no special hardware. It can keep getting better.",
-  "dur": 8.683917
+  "say": "And the food bank owns it. No subscription, no special hardware. Both models can grow: add company names, addresses, and confirmed matches, then retrain.",
+  "caption": "The food bank owns it. Both models can grow: add company names, addresses, confirmed matches, then retrain.",
+  "dur": 10.327
  },
  {
   "id": "s07",

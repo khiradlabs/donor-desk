@@ -19,8 +19,8 @@ Every page shown is the real tool running on the organizers' invented sample dat
 | 2 | Problem one: mailed checks. Dozens arrive a day. Each is matched to a donor and typed in by hand. |
 | 3 | Here is how it works. Check details go into a spreadsheet. The donor list is exported from Raiser's Edge. Staff drop both files onto one page on the laptop, which cannot reach the internet. |
 | 4 | It looks for a donor ID first. If there is none, the model compares the name and ZIP code with every donor. Ninety-five percent sure, and the check is ready. Anything less goes to a person. |
-| 5 | A chatbot is machine learning too, but a generalist. Ours is a specialist, built for one job. One way to protect donors is to mask every name before it goes to a chatbot. Our model needs no masking, because nothing leaves the laptop. It costs nothing per check, and says how sure it is. |
-| 6 | And the food bank owns it. No subscription, no AI company changing versions, no special hardware. And it can keep getting better with more data. |
+| 5 | A chatbot is machine learning too, but a generalist. Ours is a specialist, built for one job. One way to protect donors is to mask every name before it goes to a chatbot. Our model needs no masking, because nothing leaves the laptop. And it says how sure it is. |
+| 6 | And the food bank owns it. No subscription, no special hardware. Both models can grow: add company names, addresses, and confirmed matches, then retrain. |
 | 7 | Here it is, running on the sample files. Press match. |
 | 8 | One hundred twenty checks. Seventy-two are ready to enter, and against the answer key, none was wrong. Forty-eight go to a person, each with a reason. |
 | 9 | Problem two: which donors to call. One part-time coordinator, and nine hundred donors. |

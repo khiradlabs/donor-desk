@@ -1,0 +1,71 @@
+agency_id,name,agency_type,zip,households_served,has_cold_storage
+A200,Splendora Community Pantry 1,pantry,77306,489,False
+A201,Oak Ridge Community Pantry 2,pantry,77381,124,False
+A202,Magnolia Community Pantry 3,pantry,77385,182,False
+A203,Splendora Senior Center 4,senior,77384,164,True
+A204,Pinehurst Community Pantry 5,pantry,77384,41,False
+A205,Splendora Community Pantry 6,pantry,77355,287,True
+A206,Conroe School Backpack Program 7,school,77385,82,True
+A207,Panorama Community Pantry 8,pantry,77384,221,True
+A208,Tamina Senior Center 9,senior,77304,183,True
+A209,Porter Senior Center 10,senior,77356,184,False
+A210,Cut and Shoot Community Pantry 11,pantry,77301,93,False
+A211,Magnolia School Backpack Program 12,school,77304,88,True
+A212,Porter Community Pantry 13,pantry,77382,106,True
+A213,Magnolia Community Pantry 14,pantry,77386,56,True
+A214,Oak Ridge Community Pantry 15,pantry,77378,211,True
+A215,Panorama Community Pantry 16,pantry,77318,115,True
+A216,Willis Shelter Kitchen 17,shelter,77301,498,True
+A217,Conroe School Backpack Program 18,school,77384,109,True
+A218,Dobbin School Backpack Program 19,school,77306,678,True
+A219,Pinehurst Mobile Market 20,mobile,77354,157,True
+A220,Montgomery Community Pantry 21,pantry,77382,82,True
+A221,Panorama Community Pantry 22,pantry,77381,117,False
+A222,Porter Community Pantry 23,pantry,77380,213,True
+A223,Willis Senior Center 24,senior,77357,107,False
+A224,Dobbin School Backpack Program 25,school,77318,142,True
+A225,Panorama Shelter Kitchen 26,shelter,77302,208,True
+A226,Grangerland Shelter Kitchen 27,shelter,77301,880,True
+A227,Panorama Shelter Kitchen 28,shelter,77382,372,False
+A228,New Caney Community Pantry 29,pantry,77316,85,False
+A229,Cut and Shoot School Backpack Program 30,school,77386,143,True
+A230,Pinehurst Mobile Market 31,mobile,77362,679,False
+A231,Panorama Community Pantry 32,pantry,77380,330,False
+A232,Willis Community Pantry 33,pantry,77385,420,True
+A233,New Caney Senior Center 34,senior,77386,321,False
+A234,Cut and Shoot Community Pantry 35,pantry,77306,202,True
+A235,Grangerland Community Pantry 36,pantry,77362,232,True
+A236,Tamina School Backpack Program 37,school,77372,105,False
+A237,Panorama Community Pantry 38,pantry,77355,93,True
+A238,Porter Community Pantry 39,pantry,77386,280,True
+A239,Conroe Community Pantry 40,pantry,77386,58,True
+A240,Porter Community Pantry 41,pantry,77303,253,False
+A241,Montgomery Community Pantry 42,pantry,77378,492,False
+A242,Magnolia School Backpack Program 43,school,77316,108,True
+A243,Montgomery Shelter Kitchen 44,shelter,77355,155,True
+A244,Magnolia Shelter Kitchen 45,shelter,77302,803,True
+A245,Dobbin Community Pantry 46,pantry,77381,145,True
+A246,Tamina Community Pantry 47,pantry,77389,107,False
+A247,Panorama School Backpack Program 48,school,77384,63,False
+A248,Willis Mobile Market 49,mobile,77382,59,True
+A249,Dobbin Shelter Kitchen 50,shelter,77382,526,True
+A250,Tamina Community Pantry 51,pantry,77355,88,True
+A251,New Caney Community Pantry 52,pantry,77389,539,True
+A252,Magnolia Mobile Market 53,mobile,77365,456,True
+A253,Montgomery Community Pantry 54,pantry,77386,369,False
+A254,Porter Community Pantry 55,pantry,77304,63,False
+A255,Splendora Community Pantry 56,pantry,77318,107,True
+A256,Pinehurst Senior Center 57,senior,77355,208,True
+A257,Porter Community Pantry 58,pantry,77355,47,True
+A258,Porter Community Pantry 59,pantry,77355,45,True
+A259,Pinehurst Community Pantry 60,pantry,77380,58,True
+A260,Conroe Mobile Market 61,mobile,77365,630,False
+A261,Pinehurst School Backpack Program 62,school,77381,61,False
+A262,Splendora Community Pantry 63,pantry,77303,350,True
+A263,Dobbin Community Pantry 64,pantry,77318,221,True
+A264,Pinehurst Community Pantry 65,pantry,77301,298,True
+A265,Conroe Community Pantry 66,pantry,77382,221,True
+A266,Magnolia Mobile Market 67,mobile,77318,188,True
+A267,Porter Community Pantry 68,pantry,77378,351,False
+A268,Pinehurst Shelter Kitchen 69,shelter,77304,175,True
+A269,Cut and Shoot Community Pantry 70,pantry,77357,125,True

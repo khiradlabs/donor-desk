@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-12T11:00:00-06:00",
+  "as_of_date": "2026-11-30",
+  "data_label": "synthetic",
+  "model": {"name": "donor-return-v1", "horizon_months": 12, "validation": {"dataset": "KDD Cup 1998", "auc": 0.612, "top_tenth_lift": 1.99, "features": "gift history only"}},
+  "summary": {"donors_scored": 4736, "expected_returning": 1534, "at_risk_value_usd": 48210.0},
+  "donors": [
+    {
+      "donor_id": "D100412", "name": "Casey Larkin", "donor_type": "individual", "zip": "77382",
+      "return_probability": 0.81, "segment": "likely to give again",
+      "expected_gift_usd": 62.5, "last_gift_date": "2026-10-14", "gift_count": 7, "total_given_usd": 441.0,
+      "reasons": ["Gave 4 times in the last 12 months", "Last gift 47 days ago", "Gives every December"],
+      "suggested_action": "thank-you call", "suggested_channel": "phone"
+    },
+    {
+      "donor_id": "D103377", "name": "Pinewood Hardware #12", "donor_type": "business", "zip": "77301",
+      "return_probability": 0.34, "segment": "slipping away",
+      "expected_gift_usd": 410.0, "last_gift_date": "2025-12-19", "gift_count": 3, "total_given_usd": 1290.0,
+      "reasons": ["No gift in 11 months", "Gave the last two Decembers", "Large average gift"],
+      "suggested_action": "personal year-end ask", "suggested_channel": "email"
+    }
+  ]
+}

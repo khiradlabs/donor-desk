@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-12T11:00:00-06:00",
+  "data_label": "synthetic",
+  "forecast_month": "2026-12",
+  "model": {"name": "order-forecast-v1", "error_wape": 0.185, "baseline_same_month_last_year_wape": 0.200},
+  "totals": {"pounds": 512300, "change_vs_last_month_pct": 4.2, "change_vs_same_month_last_year_pct": 9.8},
+  "by_category": [
+    {"category": "produce", "pounds": 101200, "low": 86000, "high": 117500, "last_month": 96400},
+    {"category": "canned goods", "pounds": 99800, "low": 85200, "high": 114900, "last_month": 97100}
+  ],
+  "by_agency": [
+    {"agency_id": "A200", "name": "Conroe Community Pantry 1", "pounds": 14900, "last_month": 13800, "change_pct": 8.0}
+  ],
+  "history": [
+    {"month": "2026-10", "pounds": 471200}, {"month": "2026-11", "pounds": 491700}
+  ]
+}

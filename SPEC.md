@@ -76,7 +76,7 @@ Each session reads this file and WRITEUP.md first.
 
 **Session 4, app.** FastAPI app in `app/`. Page 1: call list of winnable donors sorted by value at risk, with filters, reasons, a "Draft message" button, the time machine panel, CSV export and a print view. A file upload re-runs the list. Page 2: forecast chart and table. A visible "synthetic data" label on every page. It loads `artifacts/*.json` and falls back to `contracts/*.sample.json`. Done when: both pages render in the browser with no console errors, checked by screenshot.
 
-**Session 5, drafting and demo.** `drafting/draft.py` takes one donor record, plus the forecast need when present, and returns a short outreach message through the Claude API. It must also run with no API key, from a fixed stub, so the app works before credits are claimed. Then write `demo/script.md` for the 90-second video and run the final end-to-end check at 2:15 PM. Done when: a draft appears in the app for a real key and for the stub, and the full flow runs from a clean start with one command.
+**Session 5, drafting and demo.** `drafting/draft.py` takes one donor record, plus the forecast need when present, and returns a short outreach message through the Claude API. It must also run with no API key, from a fixed stub, so the app works before credits are claimed. Then fill the brackets in `demo/VIDEO-PLAN.md` for the 90-second video and run the final end-to-end check at 2:15 PM. Done when: a draft appears in the app for a real key and for the stub, and the full flow runs from a clean start with one command.
 
 ## Final check (before recording)
 

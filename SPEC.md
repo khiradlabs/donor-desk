@@ -20,7 +20,7 @@ A working web app that answers food bank problem 2, donor outreach. It ranks don
 
 1. Are outside public data and pre-written code allowed? If not, `prep/` stays out of the submission and the generator is rewritten on the day.
 2. Does the food bank's donor sample have gift dates and amounts? If not, use `data/synthetic/`.
-3. Git: this folder is not a repository yet. Faraz decides whether to `git init`.
+3. Git: local repository on branch `main`, no remote. Each session may work in its own worktree and branch. Nothing is pushed without Faraz's yes.
 
 ## Layout and ownership
 

@@ -2,7 +2,9 @@
 
 **Team:** Donor Desk (solo)
 **Problems:** Two. Sensitive records (problem 4, track B: mailed checks) and donors to call (problem 2). Each has its own trained model.
-**Video:** `demo/donor-desk-demo.mp4` (under two minutes, AI-generated voice)
+**Video:** [Watch the two-minute demo](https://khiradlabs.github.io/donor-desk/demo/) (AI-generated voice)
+
+[![Watch the Donor Desk demo video](demo/video-poster.jpg)](https://khiradlabs.github.io/donor-desk/demo/)
 **Built at:** Houston Claude Code Impact Lab, December 12, 2026
 
 ## In one line
